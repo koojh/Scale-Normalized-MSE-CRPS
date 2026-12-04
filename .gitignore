@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+*.pth
+*.pt
+.pytest_cache/
+.ipynb_checkpoints/
+*.lock
+*.bak
+logs/

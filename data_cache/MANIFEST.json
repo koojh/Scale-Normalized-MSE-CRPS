@@ -1,0 +1,2169 @@
+{
+  "files": {
+    "ett/ETTh1.csv": {
+      "bytes": 2589657,
+      "sha256": "f18de3ad269cef59bb07b5438d79bb3042d3be49bdeecf01c1cd6d29695ee066",
+      "url": "https://raw.githubusercontent.com/zhouhaoyi/ETDataset/1d16c8f4f943005d613b5bc962e9eeb06058cf07/ETT-small/ETTh1.csv"
+    },
+    "toy/Stage1_Sine_Gaussian_Clean.xlsx": {
+      "content_sha256": "209a261d3390a767624999ea29041e26c232f08b48a053a9a2422557d3a05cca",
+      "generator": "BNN_toy_generator.py"
+    },
+    "toy/Stage1_Sine_Gaussian_Outliers.xlsx": {
+      "content_sha256": "e93cd210bff1564c1bdd77019a8f0ce12584208f001c98697925cc6a295c1cd9",
+      "generator": "BNN_toy_generator.py"
+    },
+    "toy/Stage1_Sine_MixedNoise.xlsx": {
+      "content_sha256": "7f1e302b1af409aa3690bc0d1d5d0d28985500eeb6a05c6ca81c5c3918b96e5f",
+      "generator": "BNN_toy_generator.py"
+    },
+    "toy/Stage1_Sine_Truncated.xlsx": {
+      "content_sha256": "3358fa6c0a45554639e00522470a299944c2119d316affbab2aef4a691e72016",
+      "generator": "BNN_toy_generator.py"
+    },
+    "toy/Stage2_GARCH_Gaussian_Clean.xlsx": {
+      "content_sha256": "54b81a58ab591a44a915f8a72eda876d9dedf89391927b55485feb42734831ea",
+      "generator": "BNN_toy_generator.py"
+    },
+    "toy/Stage2_GARCH_Gaussian_Outliers.xlsx": {
+      "content_sha256": "bc9dbef5fa82a4beeb488ef60ac91f2adc5d57398ae1ada5ccfbcd60e17edda5",
+      "generator": "BNN_toy_generator.py"
+    },
+    "toy/Stage2_GARCH_MixedNoise.xlsx": {
+      "content_sha256": "a6e867db9ff887c416668e80c043c2381bb084532b23eea0c1bfef2ce74aee32",
+      "generator": "BNN_toy_generator.py"
+    },
+    "toy/Stage3_MackeyGlass_Gaussian_Clean.xlsx": {
+      "content_sha256": "8b2bcb3b9fac7eec36b523075a3508448d0781699f4aa7aa9b7b4dc86424b7d6",
+      "generator": "BNN_toy_generator.py"
+    },
+    "toy/Stage3_MackeyGlass_Gaussian_Outliers.xlsx": {
+      "content_sha256": "b40111f81a4bc29be1b624942432e3faca1e349adec3b63f097564cc51f3515f",
+      "generator": "BNN_toy_generator.py"
+    },
+    "toy/Stage3_MackeyGlass_MixedNoise.xlsx": {
+      "content_sha256": "a36c62633df87e8d056cd6ce369a18e8861adeb6d305c7b584aada9adcc83199",
+      "generator": "BNN_toy_generator.py"
+    },
+    "uci/boston/data.txt": {
+      "bytes": 49588,
+      "sha256": "375129a38b523390c0844089f9d6b36c1c592878babec2a545a8f3a0e476d883",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/data.txt"
+    },
+    "uci/boston/dropout_rates.txt": {
+      "bytes": 24,
+      "sha256": "4cd8412d6cd881988baec3a4246084a3e20947dc445a60e221228143dae2e01f",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/dropout_rates.txt"
+    },
+    "uci/boston/index_features.txt": {
+      "bytes": 42,
+      "sha256": "15f51b308a7ff2b6b5968ec01281ed2eea45dc8bef06cfc46b7307bb8e1bf925",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/index_features.txt"
+    },
+    "uci/boston/index_target.txt": {
+      "bytes": 4,
+      "sha256": "f7c4f4cc6c99f0e5d21986eaf4e0ee5170b03b05ba444a6b2792a902e38f07b2",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/index_target.txt"
+    },
+    "uci/boston/index_test_0.txt": {
+      "bytes": 244,
+      "sha256": "d02f02e2d655c9f42e7f5aa879ff5b45df62fa677a96ec6ae2ee681d809cb2e1",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/index_test_0.txt"
+    },
+    "uci/boston/index_test_1.txt": {
+      "bytes": 241,
+      "sha256": "9e194f0ab3ffa463df47a6f4d991d9de4194bdb972a8f4af55781961c21282fb",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/index_test_1.txt"
+    },
+    "uci/boston/index_test_10.txt": {
+      "bytes": 247,
+      "sha256": "23fa01c3d6328963c4ca5d4dd952bb533af7f2a3ac803aa258af5ffc38373265",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/index_test_10.txt"
+    },
+    "uci/boston/index_test_11.txt": {
+      "bytes": 245,
+      "sha256": "9dfb7b916998f62ecc54e41c886090d157b89b85d45dc5f274fb7235bb04d616",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/index_test_11.txt"
+    },
+    "uci/boston/index_test_12.txt": {
+      "bytes": 237,
+      "sha256": "f2505fa6b17bb3789243c9fd995c69f024b36fea0adfabfc5e5a87050ba9cc02",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/index_test_12.txt"
+    },
+    "uci/boston/index_test_13.txt": {
+      "bytes": 244,
+      "sha256": "669837e4c15715115441743b26927d6722c0ac7a8a320d37c1ee69b4aa912d07",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/index_test_13.txt"
+    },
+    "uci/boston/index_test_14.txt": {
+      "bytes": 245,
+      "sha256": "0c568128b38323a2795816ae1f42e858b62492b4f1032bf43d7a1ce50501a6c3",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/index_test_14.txt"
+    },
+    "uci/boston/index_test_15.txt": {
+      "bytes": 244,
+      "sha256": "7067461c0bcff13b0828db879d9baef96339e66ad7b471f8431e064ab54f62c3",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/index_test_15.txt"
+    },
+    "uci/boston/index_test_16.txt": {
+      "bytes": 243,
+      "sha256": "3319188dee602c637d6174690f32c94dbdf1d946430526db77e22ba1ca9a9d3b",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/index_test_16.txt"
+    },
+    "uci/boston/index_test_17.txt": {
+      "bytes": 250,
+      "sha256": "e124baf754bfa7b92311394dfcd8bf5e49d6a35be82dd9040ade06cb528f8af4",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/index_test_17.txt"
+    },
+    "uci/boston/index_test_18.txt": {
+      "bytes": 243,
+      "sha256": "358a1268a65cfdce628acc3326b242900bf269a5b011a2af99d6a27dd3435d29",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/index_test_18.txt"
+    },
+    "uci/boston/index_test_19.txt": {
+      "bytes": 245,
+      "sha256": "e213bf5106d4286353469b7c06732c6738097d009e62073a6ae4af2b6222e96e",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/index_test_19.txt"
+    },
+    "uci/boston/index_test_2.txt": {
+      "bytes": 241,
+      "sha256": "121f73eb2e218fe157994b3354893671bb28109760b7aab2043274e5db5a7018",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/index_test_2.txt"
+    },
+    "uci/boston/index_test_3.txt": {
+      "bytes": 242,
+      "sha256": "b5de3517910e76f480b50695f21246d5dc50fc6baf117a61da2a53149ec70835",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/index_test_3.txt"
+    },
+    "uci/boston/index_test_4.txt": {
+      "bytes": 240,
+      "sha256": "b78265e146088115173bd7b9ba0f3e11a6dd67315fe8496c8410a2c161464ae1",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/index_test_4.txt"
+    },
+    "uci/boston/index_test_5.txt": {
+      "bytes": 242,
+      "sha256": "c572dbb4e3183377de8b92e4bd22f7ccd07ccb52e980155b12869c3742a11ac9",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/index_test_5.txt"
+    },
+    "uci/boston/index_test_6.txt": {
+      "bytes": 243,
+      "sha256": "f6238cd44cb73f643935eecb47b079493f93821b3f30e139d377ccbe137af68f",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/index_test_6.txt"
+    },
+    "uci/boston/index_test_7.txt": {
+      "bytes": 239,
+      "sha256": "f0b12e412778ebe2301b440e126c90587ce800ed2d7996f44ed1f1b398d98194",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/index_test_7.txt"
+    },
+    "uci/boston/index_test_8.txt": {
+      "bytes": 246,
+      "sha256": "59795f8741b9934a8b5a589849ff2b46006a1d407ee52f37827afb0d96ca5f87",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/index_test_8.txt"
+    },
+    "uci/boston/index_test_9.txt": {
+      "bytes": 250,
+      "sha256": "8c3d3e228f32db02eded9ca8e3466f03a9ca9418c10bf3bbcd6a14cdbd44a753",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/index_test_9.txt"
+    },
+    "uci/boston/index_train_0.txt": {
+      "bytes": 2176,
+      "sha256": "a100e214a3f38ba2604298f532854c7820e70d5db8bd180d34ed54ff03245782",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/index_train_0.txt"
+    },
+    "uci/boston/index_train_1.txt": {
+      "bytes": 2179,
+      "sha256": "e2c344436c83c94cb536dbdc7b2a250f935ce60441cdbb8339e1a9fae842475e",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/index_train_1.txt"
+    },
+    "uci/boston/index_train_10.txt": {
+      "bytes": 2173,
+      "sha256": "54914864085b0d6bfef69eb8ae40308d5450729274cf0a167f2c0f9807268804",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/index_train_10.txt"
+    },
+    "uci/boston/index_train_11.txt": {
+      "bytes": 2175,
+      "sha256": "207d077f5d1bb349984373c29ef215d4c85875fc5811cfcbc7962bbfa88ee4fd",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/index_train_11.txt"
+    },
+    "uci/boston/index_train_12.txt": {
+      "bytes": 2183,
+      "sha256": "001d5daf52fce1ef52282f269477772f87192f8f0fa4d05712a5c774bcae3d99",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/index_train_12.txt"
+    },
+    "uci/boston/index_train_13.txt": {
+      "bytes": 2176,
+      "sha256": "58d06ca20dd5255cfe5930e5d40656c1af874b26b86e775f6daeb2b2c179649a",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/index_train_13.txt"
+    },
+    "uci/boston/index_train_14.txt": {
+      "bytes": 2175,
+      "sha256": "a575b64af101770402a09d700978699d98f1538adf49a84e75558db1e560e0cc",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/index_train_14.txt"
+    },
+    "uci/boston/index_train_15.txt": {
+      "bytes": 2176,
+      "sha256": "a38b8a34d64240051c0ec9314be32d8c4088bad11d48d8089c1349ec45c2a911",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/index_train_15.txt"
+    },
+    "uci/boston/index_train_16.txt": {
+      "bytes": 2177,
+      "sha256": "790c9543d1ef1999e462b61666d65b8f130cfe92781c25f3b2363a66e8c71431",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/index_train_16.txt"
+    },
+    "uci/boston/index_train_17.txt": {
+      "bytes": 2170,
+      "sha256": "730f1a95e0613907d9743b827500cc919d10247395f7850ed1349e6083a91f56",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/index_train_17.txt"
+    },
+    "uci/boston/index_train_18.txt": {
+      "bytes": 2177,
+      "sha256": "66fe6729b57b746cb2996bb27e7093bbfcae266666ff1f20de61c87dfbd9c219",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/index_train_18.txt"
+    },
+    "uci/boston/index_train_19.txt": {
+      "bytes": 2175,
+      "sha256": "89b4066e7cb086dea791cc72ff6672e1c5ed0637daa35e662ddf3a8aa10f0185",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/index_train_19.txt"
+    },
+    "uci/boston/index_train_2.txt": {
+      "bytes": 2179,
+      "sha256": "d8e25659991aea5b74522d218ae43b7d15e3a810027780bf1c436ee10432ab36",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/index_train_2.txt"
+    },
+    "uci/boston/index_train_3.txt": {
+      "bytes": 2178,
+      "sha256": "0c3564bba423839fd633feb7d4bdfb02ea50988284b247f49992b51fa3e8c9fa",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/index_train_3.txt"
+    },
+    "uci/boston/index_train_4.txt": {
+      "bytes": 2180,
+      "sha256": "611a66ca4a991d86b5001864e0082613d15c5836b54bbaade68012d755e7ef87",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/index_train_4.txt"
+    },
+    "uci/boston/index_train_5.txt": {
+      "bytes": 2178,
+      "sha256": "3a6fb94d341dc1bcbd54b6ab27f7369fda5ae809cda1df09fcc6cd62e89e3e19",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/index_train_5.txt"
+    },
+    "uci/boston/index_train_6.txt": {
+      "bytes": 2177,
+      "sha256": "f4270c95be73d21a3910e0e71b266049e175ee3323803d6ca84e76cf1cd2678f",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/index_train_6.txt"
+    },
+    "uci/boston/index_train_7.txt": {
+      "bytes": 2181,
+      "sha256": "f184fc112df262916656588c1ea91e8bb8443d10910164c29dc96accd2c93496",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/index_train_7.txt"
+    },
+    "uci/boston/index_train_8.txt": {
+      "bytes": 2174,
+      "sha256": "d21805b15bcb785c208dd5b2f2fd84ecfe0b41e8c9052762ea7553adc75d9dcd",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/index_train_8.txt"
+    },
+    "uci/boston/index_train_9.txt": {
+      "bytes": 2170,
+      "sha256": "e29fdd5fe2951f01f883842233fb661333c74698713c05c62737fab36168e778",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/index_train_9.txt"
+    },
+    "uci/boston/n_epochs.txt": {
+      "bytes": 4,
+      "sha256": "ec185e1b830b1db532bb59fae58e706de8371497b7a26a48795e7b870de6ab69",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/n_epochs.txt"
+    },
+    "uci/boston/n_hidden.txt": {
+      "bytes": 4,
+      "sha256": "45e26aeb4a0e45265193e9293e88a93d9b3c89af4e401cb1812161c4568d0b51",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/n_hidden.txt"
+    },
+    "uci/boston/n_splits.txt": {
+      "bytes": 4,
+      "sha256": "8ce88a8842c1584e3d6871e84e166e3b513c3ce2a9da6166760c7af1645dea29",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/n_splits.txt"
+    },
+    "uci/boston/tau_values.txt": {
+      "bytes": 16,
+      "sha256": "be8a85680ee050a304ffa111f63d1fb060ea83e4b9f8d7cfa71404b86e893019",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/bostonHousing/data/tau_values.txt"
+    },
+    "uci/concrete/data.txt": {
+      "bytes": 58889,
+      "sha256": "ee6fc9c9acc3186493f1fc1a47279c6c5b7108f3c0bd09dae21cb2a761f4011d",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/data.txt"
+    },
+    "uci/concrete/dropout_rates.txt": {
+      "bytes": 24,
+      "sha256": "4cd8412d6cd881988baec3a4246084a3e20947dc445a60e221228143dae2e01f",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/dropout_rates.txt"
+    },
+    "uci/concrete/index_features.txt": {
+      "bytes": 24,
+      "sha256": "6262a5bb7352860c68e44f0ad13ba5492a0a1128a2288cbd4f7e6ca85339eebc",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/index_features.txt"
+    },
+    "uci/concrete/index_target.txt": {
+      "bytes": 3,
+      "sha256": "e0c18a6a8d48da87994c100bbb324c758d413e95f0fa5135bd0738a692b4d56f",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/index_target.txt"
+    },
+    "uci/concrete/index_test_0.txt": {
+      "bytes": 504,
+      "sha256": "2b5110afa7858eb030c4180a7715e0b47ad934135eb36e0eca775d49f8375bae",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/index_test_0.txt"
+    },
+    "uci/concrete/index_test_1.txt": {
+      "bytes": 501,
+      "sha256": "78bcac2b9659b385693c89feae5498c48121bd5699b00524c36e949ce38a98bc",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/index_test_1.txt"
+    },
+    "uci/concrete/index_test_10.txt": {
+      "bytes": 506,
+      "sha256": "7fe28ff4f9728541e49258e4ee0a274c0f0a2bdb348363f3971eb47613f8bb4f",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/index_test_10.txt"
+    },
+    "uci/concrete/index_test_11.txt": {
+      "bytes": 510,
+      "sha256": "5ed05771d0aee6286ca8e8b0c2f122761f0bdba7d721e0a44b9c995a577873b4",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/index_test_11.txt"
+    },
+    "uci/concrete/index_test_12.txt": {
+      "bytes": 513,
+      "sha256": "64f818edcd8846da80429c469be6262f663d860800ca0ba9531e9799f04d6fd3",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/index_test_12.txt"
+    },
+    "uci/concrete/index_test_13.txt": {
+      "bytes": 506,
+      "sha256": "81d17c31a374a40c1e15348913bb1f77711e2b3ad5dde85d07f8c518e7a24377",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/index_test_13.txt"
+    },
+    "uci/concrete/index_test_14.txt": {
+      "bytes": 508,
+      "sha256": "5137e6aeea268b2aeae857b2b00d08e2eaaf211514421b78cf4d20bc16cde248",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/index_test_14.txt"
+    },
+    "uci/concrete/index_test_15.txt": {
+      "bytes": 506,
+      "sha256": "f9fb15d2c4e5a8ea5011e8fe22d62d4f3f7dccf0dd919a8fb9c9cc0b73a2a943",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/index_test_15.txt"
+    },
+    "uci/concrete/index_test_16.txt": {
+      "bytes": 502,
+      "sha256": "bdd3610ac4dff2fb4399453838ecf94fc6b98cb7c843e75f7961c0ace7e7d300",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/index_test_16.txt"
+    },
+    "uci/concrete/index_test_17.txt": {
+      "bytes": 506,
+      "sha256": "fb5bb9327f80401d738b35151eca8925b206a8ad0568fd718a9c43e000f5323a",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/index_test_17.txt"
+    },
+    "uci/concrete/index_test_18.txt": {
+      "bytes": 511,
+      "sha256": "e6ff457537ad4ddd88c4849c52546992740e5f4c5095d438b9044be5918ab7dd",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/index_test_18.txt"
+    },
+    "uci/concrete/index_test_19.txt": {
+      "bytes": 506,
+      "sha256": "c97111d0eca26962d93adf224f8b0b337854afca1b0cbdbb9b4be281fbc2e8bc",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/index_test_19.txt"
+    },
+    "uci/concrete/index_test_2.txt": {
+      "bytes": 509,
+      "sha256": "34f5d660a80c2652e0a296ecb1df56da8185a3d959cdcdd1ab878052783f12b2",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/index_test_2.txt"
+    },
+    "uci/concrete/index_test_3.txt": {
+      "bytes": 505,
+      "sha256": "60f36e92e1c1200c5c30f2482253051e4c64de012dc5679073e750bcd715a6bf",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/index_test_3.txt"
+    },
+    "uci/concrete/index_test_4.txt": {
+      "bytes": 504,
+      "sha256": "cf365030cc82ca1b32f4445fbccbb0cb16ee87155f5fade6a5f8da2fc86b218c",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/index_test_4.txt"
+    },
+    "uci/concrete/index_test_5.txt": {
+      "bytes": 504,
+      "sha256": "06ad59ea34d68ed6db182bdb4f066789290db9c8c2da0817ffbd7790352665f1",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/index_test_5.txt"
+    },
+    "uci/concrete/index_test_6.txt": {
+      "bytes": 507,
+      "sha256": "dcea2bfebdde17e32df0afd11ff14ad093d09393e7fb175348475dcaa98ded60",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/index_test_6.txt"
+    },
+    "uci/concrete/index_test_7.txt": {
+      "bytes": 506,
+      "sha256": "b74d850d4dda462d69c391e6f0a08b30b4e284d61758908d2ce411308ddfd936",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/index_test_7.txt"
+    },
+    "uci/concrete/index_test_8.txt": {
+      "bytes": 509,
+      "sha256": "f76724e27f0a7d2ae20a4c7a0e2ee68f546e0340ab8b263b060dcc26639a51a2",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/index_test_8.txt"
+    },
+    "uci/concrete/index_test_9.txt": {
+      "bytes": 516,
+      "sha256": "a02b07565b4b01fd2855afab5e428c305770eb01e03efab34bf674928128f3c5",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/index_test_9.txt"
+    },
+    "uci/concrete/index_train_0.txt": {
+      "bytes": 4566,
+      "sha256": "4a196678202d5cd1ad2ebf4a63816e006b4671d711485dcfdf3c5e7e937633a9",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/index_train_0.txt"
+    },
+    "uci/concrete/index_train_1.txt": {
+      "bytes": 4569,
+      "sha256": "88d85ef8f990d8639bb68058907cdd16fc9f88c94d6f7acd06669607957e041b",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/index_train_1.txt"
+    },
+    "uci/concrete/index_train_10.txt": {
+      "bytes": 4564,
+      "sha256": "22836de12278047f94d7aeb98aa26df3cb41097cb32443832a9c9973367717d5",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/index_train_10.txt"
+    },
+    "uci/concrete/index_train_11.txt": {
+      "bytes": 4560,
+      "sha256": "89852dd73680a53883a007e5d73e5de6ab32e5a7efb8bd2ac8c9f0f3f3ce43c2",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/index_train_11.txt"
+    },
+    "uci/concrete/index_train_12.txt": {
+      "bytes": 4557,
+      "sha256": "7c5f920cfc8be5a487ea024b22baf60860de39f4436d3ad9358e8c60d1a3a9a6",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/index_train_12.txt"
+    },
+    "uci/concrete/index_train_13.txt": {
+      "bytes": 4564,
+      "sha256": "4d1b23b38ddf5912e5951ed0836cee4ff747f32847f37fa3ec4ede5341eeac81",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/index_train_13.txt"
+    },
+    "uci/concrete/index_train_14.txt": {
+      "bytes": 4562,
+      "sha256": "128c04de2a14a113d9d75ce3545a76261e9d52901a25eae5fb7294b8743bc6e1",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/index_train_14.txt"
+    },
+    "uci/concrete/index_train_15.txt": {
+      "bytes": 4564,
+      "sha256": "268edf135976ac34a70f6f1456c0eb0d8ccb61fa51705d5c0e946638c7f6ead5",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/index_train_15.txt"
+    },
+    "uci/concrete/index_train_16.txt": {
+      "bytes": 4568,
+      "sha256": "00be404624485433f6c199713ee9d78e986bbb1cdd12d651d015f282dee39b04",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/index_train_16.txt"
+    },
+    "uci/concrete/index_train_17.txt": {
+      "bytes": 4564,
+      "sha256": "0d536ad5f06de3cc3c72579c717beb6dcbb2d0c8213b574d714a16bb6f8aa531",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/index_train_17.txt"
+    },
+    "uci/concrete/index_train_18.txt": {
+      "bytes": 4559,
+      "sha256": "cfb6d7dbb8f5376456e5c12a093dcd26f5932ea4625053b25a7be7ea42af3c96",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/index_train_18.txt"
+    },
+    "uci/concrete/index_train_19.txt": {
+      "bytes": 4564,
+      "sha256": "1b7f2a98ebc3ccb3a78465c43d9da79dfacd41f8905507074a61944ae395a49e",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/index_train_19.txt"
+    },
+    "uci/concrete/index_train_2.txt": {
+      "bytes": 4561,
+      "sha256": "b4d6aefc9866ed828622d9825f3882d036543ee6196fbc700dcad1906a58b33e",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/index_train_2.txt"
+    },
+    "uci/concrete/index_train_3.txt": {
+      "bytes": 4565,
+      "sha256": "fef4101e110da9b2358b93da30397d776b939bb37f7cd3e70789067cf6f18192",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/index_train_3.txt"
+    },
+    "uci/concrete/index_train_4.txt": {
+      "bytes": 4566,
+      "sha256": "88037ad5cc8a1bf50d2d210bf1f2c395b28a312d6457c7f553febec0cd131564",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/index_train_4.txt"
+    },
+    "uci/concrete/index_train_5.txt": {
+      "bytes": 4566,
+      "sha256": "1576f408db9279c0609d3c578e5061b531b5507d2384874b38052b1600194749",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/index_train_5.txt"
+    },
+    "uci/concrete/index_train_6.txt": {
+      "bytes": 4563,
+      "sha256": "fff5a5bd076da7b414ddae6cabebdbc887bd4df513928d795559a732ce36c1a8",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/index_train_6.txt"
+    },
+    "uci/concrete/index_train_7.txt": {
+      "bytes": 4564,
+      "sha256": "576c885a17938847c702f3a1d62e71e303e995f3bfb6d1c7a036c0d4621e5c67",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/index_train_7.txt"
+    },
+    "uci/concrete/index_train_8.txt": {
+      "bytes": 4561,
+      "sha256": "5edc7e6d96c33a65dcb518a90f8f9efbe7b9af4b1fc4ae8e6ca7d13e0ace582c",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/index_train_8.txt"
+    },
+    "uci/concrete/index_train_9.txt": {
+      "bytes": 4554,
+      "sha256": "b28864bfd382d9534f83812e0fa8f4af02474560da86c6a80895f4a7f465df8f",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/index_train_9.txt"
+    },
+    "uci/concrete/n_epochs.txt": {
+      "bytes": 4,
+      "sha256": "ec185e1b830b1db532bb59fae58e706de8371497b7a26a48795e7b870de6ab69",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/n_epochs.txt"
+    },
+    "uci/concrete/n_hidden.txt": {
+      "bytes": 4,
+      "sha256": "45e26aeb4a0e45265193e9293e88a93d9b3c89af4e401cb1812161c4568d0b51",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/n_hidden.txt"
+    },
+    "uci/concrete/n_splits.txt": {
+      "bytes": 4,
+      "sha256": "8ce88a8842c1584e3d6871e84e166e3b513c3ce2a9da6166760c7af1645dea29",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/n_splits.txt"
+    },
+    "uci/concrete/tau_values.txt": {
+      "bytes": 20,
+      "sha256": "f10a24e923269e809570c27a5bc1943a8e8eda936aec1bc6d2644cd530c14842",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/concrete/data/tau_values.txt"
+    },
+    "uci/energy/data.txt": {
+      "bytes": 36078,
+      "sha256": "2cfdea7530ab343514526963605311746a4956d27573ba98551464532265de82",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/data.txt"
+    },
+    "uci/energy/dropout_rates.txt": {
+      "bytes": 22,
+      "sha256": "4d1d2bcb13797386e061d3e8378c97c053178a938a95846369d575dcedaf2fcf",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/dropout_rates.txt"
+    },
+    "uci/energy/index_features.txt": {
+      "bytes": 24,
+      "sha256": "6262a5bb7352860c68e44f0ad13ba5492a0a1128a2288cbd4f7e6ca85339eebc",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/index_features.txt"
+    },
+    "uci/energy/index_target.txt": {
+      "bytes": 3,
+      "sha256": "e0c18a6a8d48da87994c100bbb324c758d413e95f0fa5135bd0738a692b4d56f",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/index_target.txt"
+    },
+    "uci/energy/index_test_0.txt": {
+      "bytes": 373,
+      "sha256": "89c85d611379ba40cf3027908e6e06f522579ea795204aba918ee6a9e29c610d",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/index_test_0.txt"
+    },
+    "uci/energy/index_test_1.txt": {
+      "bytes": 369,
+      "sha256": "56f39319de674d75454b8aab8e4a0c5f139d49a41131833c8616a428e36f6a42",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/index_test_1.txt"
+    },
+    "uci/energy/index_test_10.txt": {
+      "bytes": 378,
+      "sha256": "e3c1b7b02dd79bcaec4539c25f02f518d57645de18072359c0f617e0dc75142d",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/index_test_10.txt"
+    },
+    "uci/energy/index_test_11.txt": {
+      "bytes": 376,
+      "sha256": "e9d91f92a6f2143be3c7623e9eba1a2511c890de8fdbf0a25d46196fd8c18404",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/index_test_11.txt"
+    },
+    "uci/energy/index_test_12.txt": {
+      "bytes": 375,
+      "sha256": "186ac08c4b7aaa2c23a03a0333df8085180d8cf6af7a4f0f910699ff8f0d35a5",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/index_test_12.txt"
+    },
+    "uci/energy/index_test_13.txt": {
+      "bytes": 371,
+      "sha256": "72111869174719be651ff7bb57216a901c5c2e163d180bf8d89d46ebe7c9f646",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/index_test_13.txt"
+    },
+    "uci/energy/index_test_14.txt": {
+      "bytes": 375,
+      "sha256": "b0f70b137865ea5ec642ef410840fc3fb168b3941fea0a10638980d6ed011aa4",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/index_test_14.txt"
+    },
+    "uci/energy/index_test_15.txt": {
+      "bytes": 373,
+      "sha256": "12e4ba33a92e6982019cb8466dd071f5f734a33b7447fdb5fa1d79f85f9a39ab",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/index_test_15.txt"
+    },
+    "uci/energy/index_test_16.txt": {
+      "bytes": 376,
+      "sha256": "7d62b84d018e79a5a4a197fdf2de1bb05724f562a5faf73ce719af0debbbbd05",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/index_test_16.txt"
+    },
+    "uci/energy/index_test_17.txt": {
+      "bytes": 371,
+      "sha256": "8532131dfd200d4cc07c7815e924365228775a8347d29bf96ea27c7284166e07",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/index_test_17.txt"
+    },
+    "uci/energy/index_test_18.txt": {
+      "bytes": 373,
+      "sha256": "4f7141cc6af530748cf38577468dbc511c4577ce99654850f2d555a001179679",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/index_test_18.txt"
+    },
+    "uci/energy/index_test_19.txt": {
+      "bytes": 373,
+      "sha256": "d73bdcb5204afde98a417637b2068925064277e585bb6c1949b3135db6603718",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/index_test_19.txt"
+    },
+    "uci/energy/index_test_2.txt": {
+      "bytes": 374,
+      "sha256": "eebb7b76e05c7d636de2d3b0ad2293fe4749a292dc1aaf4d1923af08529ea23c",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/index_test_2.txt"
+    },
+    "uci/energy/index_test_3.txt": {
+      "bytes": 378,
+      "sha256": "02a615aa470ae34dd423ed754bc7ba4a7281a9fa2d2b223ee8ca09de59bfe623",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/index_test_3.txt"
+    },
+    "uci/energy/index_test_4.txt": {
+      "bytes": 373,
+      "sha256": "fbab45b71b291b6f8ac44c4eaa4c59acb46ef15e11e5a8555b4a0ad8e9ae92e8",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/index_test_4.txt"
+    },
+    "uci/energy/index_test_5.txt": {
+      "bytes": 375,
+      "sha256": "ef9865ee844ee106fc8194a629abe9389818334e6fced9e96218a18a4ba448a0",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/index_test_5.txt"
+    },
+    "uci/energy/index_test_6.txt": {
+      "bytes": 373,
+      "sha256": "10d40aad8970662b9fec0aff972133781991f0911f316dc83485f09a54f79fd8",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/index_test_6.txt"
+    },
+    "uci/energy/index_test_7.txt": {
+      "bytes": 373,
+      "sha256": "d1c46645b68ed5a3a5afdeed29a70153536d6eed9c1fb5b0def8b067210b5e4c",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/index_test_7.txt"
+    },
+    "uci/energy/index_test_8.txt": {
+      "bytes": 374,
+      "sha256": "265fe17f454ceea3d1b10a33e1fedf6d723bc7eedf1d44c763dfbe8e5caca616",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/index_test_8.txt"
+    },
+    "uci/energy/index_test_9.txt": {
+      "bytes": 365,
+      "sha256": "f569716377a60d872a6b00ffc4aa328e1a23bb168b1c192fc0dd5e4ae6d69d62",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/index_test_9.txt"
+    },
+    "uci/energy/index_train_0.txt": {
+      "bytes": 3357,
+      "sha256": "f33270004a346c6f782a73b6fb6aa959cb96dfa129064897193c0a3c580aee71",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/index_train_0.txt"
+    },
+    "uci/energy/index_train_1.txt": {
+      "bytes": 3361,
+      "sha256": "810c0f2e03d9096e3f5be356c18fb12be63ad0bfc597b90800c2ffa6827ec496",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/index_train_1.txt"
+    },
+    "uci/energy/index_train_10.txt": {
+      "bytes": 3352,
+      "sha256": "008d100d0ca356e951255ce5056d0af27c219f51753cf565e7a5fe4a9bf1bcb8",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/index_train_10.txt"
+    },
+    "uci/energy/index_train_11.txt": {
+      "bytes": 3354,
+      "sha256": "fa443b7285d0f2d401f23b0f75c82669987bc83f4a34bb377bd4c7a3a3b66b68",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/index_train_11.txt"
+    },
+    "uci/energy/index_train_12.txt": {
+      "bytes": 3355,
+      "sha256": "c93804460c536070fdc26a7016176e92ae39a857bef81190ae5fb279b229407b",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/index_train_12.txt"
+    },
+    "uci/energy/index_train_13.txt": {
+      "bytes": 3359,
+      "sha256": "75cdd18ca3ff5c2c9fc75fbbcb5cefae78c6db69ffc21cab71c3dcfa2f26fafe",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/index_train_13.txt"
+    },
+    "uci/energy/index_train_14.txt": {
+      "bytes": 3355,
+      "sha256": "730b19907d3e9094520f17cc257521b55127fb99ca8e8d976a0def911771ee20",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/index_train_14.txt"
+    },
+    "uci/energy/index_train_15.txt": {
+      "bytes": 3357,
+      "sha256": "b0ceba6a69e74f4ae0dd4be720a8ee1ce1154e39a9a716b8385b7e610d61dfb9",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/index_train_15.txt"
+    },
+    "uci/energy/index_train_16.txt": {
+      "bytes": 3354,
+      "sha256": "794bc251054ab50da6764352b2527436e11a9e16c7bc3929d56e2c96987116ed",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/index_train_16.txt"
+    },
+    "uci/energy/index_train_17.txt": {
+      "bytes": 3359,
+      "sha256": "26b272b55f5bf48ee8f2fd44064e357057cc653fb8bf8b8772e7b6ad9848757f",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/index_train_17.txt"
+    },
+    "uci/energy/index_train_18.txt": {
+      "bytes": 3357,
+      "sha256": "71a6eef3fda2cf742e401ae457ec6664d1abbe7e55c1dd6ccb0a2e033546613e",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/index_train_18.txt"
+    },
+    "uci/energy/index_train_19.txt": {
+      "bytes": 3357,
+      "sha256": "1d71a05b97d071836476d782159b3a14c86f508dccb97d4b2a99aab186b5a0d5",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/index_train_19.txt"
+    },
+    "uci/energy/index_train_2.txt": {
+      "bytes": 3356,
+      "sha256": "f6a4e7cc3a4ae823558f939b68c018ddaf6252227854b092fb1b699efbd8bf8c",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/index_train_2.txt"
+    },
+    "uci/energy/index_train_3.txt": {
+      "bytes": 3352,
+      "sha256": "9228a121113f97fa1d9f39e66ac0112bde28d477e5022dda113159d828f9b671",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/index_train_3.txt"
+    },
+    "uci/energy/index_train_4.txt": {
+      "bytes": 3357,
+      "sha256": "ea063e0a2953463e592ecac03033c6be5f3b61e995ad804ec25e6379cd2cf86b",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/index_train_4.txt"
+    },
+    "uci/energy/index_train_5.txt": {
+      "bytes": 3355,
+      "sha256": "f8a9eea4a90c8b15becc800ae8b353bca75e399e94d3d0a87885698fd74d88f2",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/index_train_5.txt"
+    },
+    "uci/energy/index_train_6.txt": {
+      "bytes": 3357,
+      "sha256": "e28555be0c982f62b124fdc0edef7e76b06ac25b962cc3b7a959a81a0d67aac8",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/index_train_6.txt"
+    },
+    "uci/energy/index_train_7.txt": {
+      "bytes": 3357,
+      "sha256": "e38c65fbbdbfe2b1801433ca1253c8c163bff39b35188a7fed73d5f451d1aba3",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/index_train_7.txt"
+    },
+    "uci/energy/index_train_8.txt": {
+      "bytes": 3356,
+      "sha256": "810584c58f528dc11cb31501a1336f173480c806635bdedea951dbff9c81ba3e",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/index_train_8.txt"
+    },
+    "uci/energy/index_train_9.txt": {
+      "bytes": 3365,
+      "sha256": "f4b0155527bb66bdfbf226d1bc0128c07727b32cf1bb76d27d5de77f73c8989d",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/index_train_9.txt"
+    },
+    "uci/energy/n_epochs.txt": {
+      "bytes": 4,
+      "sha256": "ec185e1b830b1db532bb59fae58e706de8371497b7a26a48795e7b870de6ab69",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/n_epochs.txt"
+    },
+    "uci/energy/n_hidden.txt": {
+      "bytes": 4,
+      "sha256": "45e26aeb4a0e45265193e9293e88a93d9b3c89af4e401cb1812161c4568d0b51",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/n_hidden.txt"
+    },
+    "uci/energy/n_splits.txt": {
+      "bytes": 4,
+      "sha256": "8ce88a8842c1584e3d6871e84e166e3b513c3ce2a9da6166760c7af1645dea29",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/n_splits.txt"
+    },
+    "uci/energy/tau_values.txt": {
+      "bytes": 17,
+      "sha256": "1de38b0d7e9b7f8304aefd0699eb50f8b889a48cced0d0ca6a5c28584da66809",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/energy/data/tau_values.txt"
+    },
+    "uci/kin8nm/data.txt": {
+      "bytes": 1196032,
+      "sha256": "f28f38b5e32b09e90b675a1e265c3dda1fd0ded375780bfcc44a6a4b152bfc50",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/data.txt"
+    },
+    "uci/kin8nm/dropout_rates.txt": {
+      "bytes": 22,
+      "sha256": "4d1d2bcb13797386e061d3e8378c97c053178a938a95846369d575dcedaf2fcf",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/dropout_rates.txt"
+    },
+    "uci/kin8nm/index_features.txt": {
+      "bytes": 24,
+      "sha256": "6262a5bb7352860c68e44f0ad13ba5492a0a1128a2288cbd4f7e6ca85339eebc",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/index_features.txt"
+    },
+    "uci/kin8nm/index_target.txt": {
+      "bytes": 3,
+      "sha256": "e0c18a6a8d48da87994c100bbb324c758d413e95f0fa5135bd0738a692b4d56f",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/index_target.txt"
+    },
+    "uci/kin8nm/index_test_0.txt": {
+      "bytes": 4800,
+      "sha256": "0497abc4499e7ac18ab9f88c40f14d240a6a24f61ed251101c64105ac574a5b6",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/index_test_0.txt"
+    },
+    "uci/kin8nm/index_test_1.txt": {
+      "bytes": 4797,
+      "sha256": "9b8a533fa1ceea69e49ca5ec34c437fa712be7b1919ae8f1d4f927187f86e996",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/index_test_1.txt"
+    },
+    "uci/kin8nm/index_test_10.txt": {
+      "bytes": 4789,
+      "sha256": "89c0d7499ddb10be82628ddeffefd244b7d7f4f4db8185d3c647302090685d9a",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/index_test_10.txt"
+    },
+    "uci/kin8nm/index_test_11.txt": {
+      "bytes": 4798,
+      "sha256": "9b355be794d66369e61fb211d7d9feacaf0215d1481b132e3df7ce4f6a774120",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/index_test_11.txt"
+    },
+    "uci/kin8nm/index_test_12.txt": {
+      "bytes": 4795,
+      "sha256": "44faf25907306a330102eda4b300e8c5b7f47d8ee10bf274f04cab29922eb15c",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/index_test_12.txt"
+    },
+    "uci/kin8nm/index_test_13.txt": {
+      "bytes": 4801,
+      "sha256": "8fcc00f1672053a44d302502fae5b6ca76e9b54bc6d7f84f06af94f65b22a8a6",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/index_test_13.txt"
+    },
+    "uci/kin8nm/index_test_14.txt": {
+      "bytes": 4799,
+      "sha256": "d9a4358d0d1f35888eb865920f212126ad358ed68e2074787bc856298d2f4f13",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/index_test_14.txt"
+    },
+    "uci/kin8nm/index_test_15.txt": {
+      "bytes": 4819,
+      "sha256": "ddc874ac9da56ba270eb47e1211288a362c5aaa5cdcc17f7476147f015d119a5",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/index_test_15.txt"
+    },
+    "uci/kin8nm/index_test_16.txt": {
+      "bytes": 4786,
+      "sha256": "076bdf732266da0d9abad7a58e5f1541c94a355f135fdcef9bd73c7032512514",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/index_test_16.txt"
+    },
+    "uci/kin8nm/index_test_17.txt": {
+      "bytes": 4797,
+      "sha256": "478a85e03552333aa47e49bf021f949acab8d4b16314481dc6c674e9fe4357c1",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/index_test_17.txt"
+    },
+    "uci/kin8nm/index_test_18.txt": {
+      "bytes": 4799,
+      "sha256": "4059b20b2f273fc8ad1ec61b7a5616150ad3de05567b235b9b683ac0f325ac9c",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/index_test_18.txt"
+    },
+    "uci/kin8nm/index_test_19.txt": {
+      "bytes": 4809,
+      "sha256": "b152f683d9fce8079fd9472d515e9b99e02bf16d05f58bd1b4fae8d4050ff8c3",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/index_test_19.txt"
+    },
+    "uci/kin8nm/index_test_2.txt": {
+      "bytes": 4804,
+      "sha256": "ff8d23e2e8c6563df787fe2b519f4c1b29d7bc2720b09f7460f0961612959175",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/index_test_2.txt"
+    },
+    "uci/kin8nm/index_test_3.txt": {
+      "bytes": 4801,
+      "sha256": "3e4c7a0d0ddb497c1be442dafbd2c1034d1dfb301037916ba69d0d251d4860ea",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/index_test_3.txt"
+    },
+    "uci/kin8nm/index_test_4.txt": {
+      "bytes": 4806,
+      "sha256": "be792bb39cf2bbdfa695a225fcd841847f54ba4542e8b5669e0942a6979e0bae",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/index_test_4.txt"
+    },
+    "uci/kin8nm/index_test_5.txt": {
+      "bytes": 4798,
+      "sha256": "922d77255d053d3c476917e52380bfc29cad612a0619de1a656e3b3be0ab08ac",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/index_test_5.txt"
+    },
+    "uci/kin8nm/index_test_6.txt": {
+      "bytes": 4805,
+      "sha256": "4c0dcfdda9ff9cb676de3816a643827d3bc943b1320d267b996d98ed9e76ef4d",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/index_test_6.txt"
+    },
+    "uci/kin8nm/index_test_7.txt": {
+      "bytes": 4804,
+      "sha256": "93a3e0d9cefefe575c054b089969e272133e2604baca909fcaaeff620786ed9c",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/index_test_7.txt"
+    },
+    "uci/kin8nm/index_test_8.txt": {
+      "bytes": 4794,
+      "sha256": "67dae31f79a6923da25ba917d39a14ce165bfc2f71bd314b3b4a7645f39b779f",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/index_test_8.txt"
+    },
+    "uci/kin8nm/index_test_9.txt": {
+      "bytes": 4802,
+      "sha256": "7d6e3ff6e714aa40ffa8d4dff3f14c7d1c75b80f36c2bfc6af499565b55f0bdc",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/index_test_9.txt"
+    },
+    "uci/kin8nm/index_train_0.txt": {
+      "bytes": 43242,
+      "sha256": "f1f932363ce1349ec2db98d873a2c3180b6e0e4e028515ae96e20bc871640377",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/index_train_0.txt"
+    },
+    "uci/kin8nm/index_train_1.txt": {
+      "bytes": 43245,
+      "sha256": "45e48d93ce450d998353a0fdb504084ebe6fdb9fff59e1095335b54572064abb",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/index_train_1.txt"
+    },
+    "uci/kin8nm/index_train_10.txt": {
+      "bytes": 43253,
+      "sha256": "7476c5d3199aca6c74980a9205682f3cf98c8b8a2ab052106f21f49c4a63dee7",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/index_train_10.txt"
+    },
+    "uci/kin8nm/index_train_11.txt": {
+      "bytes": 43244,
+      "sha256": "76b26d0db4bf1659b4d55b0c72098ac68b7b7c2e46f2c8a1f07e92f115a6d70c",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/index_train_11.txt"
+    },
+    "uci/kin8nm/index_train_12.txt": {
+      "bytes": 43247,
+      "sha256": "1840bcbc2d97279df0b2190c9daf952c068345a163be549e280647b8147ecbe1",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/index_train_12.txt"
+    },
+    "uci/kin8nm/index_train_13.txt": {
+      "bytes": 43241,
+      "sha256": "2d62a47c0160e6144939cf7388c1c029480d4f167cb38f9b1b4cc38382967fed",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/index_train_13.txt"
+    },
+    "uci/kin8nm/index_train_14.txt": {
+      "bytes": 43243,
+      "sha256": "5809db492d32b7a21bdf2916a3a1733b26fa10edf2d8c47db7c68ac9723e9b4d",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/index_train_14.txt"
+    },
+    "uci/kin8nm/index_train_15.txt": {
+      "bytes": 43223,
+      "sha256": "312abef0c287e7c4e9c1c70af9e0ff9b68c4d3dc01874c02be6934049de8db75",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/index_train_15.txt"
+    },
+    "uci/kin8nm/index_train_16.txt": {
+      "bytes": 43256,
+      "sha256": "8b0acdbe246182a1a1dec42dd6d8a0f822f9a40decb86e92563e5f5d409ba92a",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/index_train_16.txt"
+    },
+    "uci/kin8nm/index_train_17.txt": {
+      "bytes": 43245,
+      "sha256": "04826424b813be7acd406f8e0f60cfcaa0b86b7cf634e46f4c1b78f1d38bfee3",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/index_train_17.txt"
+    },
+    "uci/kin8nm/index_train_18.txt": {
+      "bytes": 43243,
+      "sha256": "8a3eb25b715077acadf05cfb80bf282ac7b88025fec4891717e36cb12a2e8e66",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/index_train_18.txt"
+    },
+    "uci/kin8nm/index_train_19.txt": {
+      "bytes": 43233,
+      "sha256": "5af4fb2fa580d8cb5f47c4ab904005afed25cce0ec8cec47a8ae9e0374119aa8",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/index_train_19.txt"
+    },
+    "uci/kin8nm/index_train_2.txt": {
+      "bytes": 43238,
+      "sha256": "c70f7cd83a0333da816deae09bfdae4872fe58c992d179ab0686f2f5708ff3a7",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/index_train_2.txt"
+    },
+    "uci/kin8nm/index_train_3.txt": {
+      "bytes": 43241,
+      "sha256": "2afa28c4483bfdf2ecae3e93599d206d76d1a276fba5793400c208cad09ddb50",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/index_train_3.txt"
+    },
+    "uci/kin8nm/index_train_4.txt": {
+      "bytes": 43236,
+      "sha256": "5bcca145b30ab23dabb10665068c45cd9a30136964a86fe579b8e8c2635bddd9",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/index_train_4.txt"
+    },
+    "uci/kin8nm/index_train_5.txt": {
+      "bytes": 43244,
+      "sha256": "83b2198373d8534d3b04716ffeae80da81efaf2da1f38a431d0f8c8a3a1b2763",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/index_train_5.txt"
+    },
+    "uci/kin8nm/index_train_6.txt": {
+      "bytes": 43237,
+      "sha256": "ecf2e448c8be9450d2f615f18b94d80185ca8e192a9847249f7f398eca540e94",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/index_train_6.txt"
+    },
+    "uci/kin8nm/index_train_7.txt": {
+      "bytes": 43238,
+      "sha256": "566a42a9dfef71a0b63aaba607281c58212a9cfa82ee7dcddbadd499cdb8862d",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/index_train_7.txt"
+    },
+    "uci/kin8nm/index_train_8.txt": {
+      "bytes": 43248,
+      "sha256": "06668d633cc83f112993f5be931dbcddd7be78e924bf920380baeed520e9d31f",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/index_train_8.txt"
+    },
+    "uci/kin8nm/index_train_9.txt": {
+      "bytes": 43240,
+      "sha256": "138228c556f701918096b903d996167d1733e0f3d1ff293d022437f88e8ecfea",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/index_train_9.txt"
+    },
+    "uci/kin8nm/n_epochs.txt": {
+      "bytes": 4,
+      "sha256": "ec185e1b830b1db532bb59fae58e706de8371497b7a26a48795e7b870de6ab69",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/n_epochs.txt"
+    },
+    "uci/kin8nm/n_hidden.txt": {
+      "bytes": 4,
+      "sha256": "45e26aeb4a0e45265193e9293e88a93d9b3c89af4e401cb1812161c4568d0b51",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/n_hidden.txt"
+    },
+    "uci/kin8nm/n_splits.txt": {
+      "bytes": 4,
+      "sha256": "8ce88a8842c1584e3d6871e84e166e3b513c3ce2a9da6166760c7af1645dea29",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/n_splits.txt"
+    },
+    "uci/kin8nm/tau_values.txt": {
+      "bytes": 15,
+      "sha256": "361f5a0c8771bc09fbe82189670c42700546e5a97c169ea79018d5ec07f76ac9",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/kin8nm/data/tau_values.txt"
+    },
+    "uci/naval/data.txt": {
+      "bytes": 3460860,
+      "sha256": "23d0ead65f7865ff7ff1dd4f67566e1e9dbb19c79b45827e91b7606048462812",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/data.txt"
+    },
+    "uci/naval/dropout_rates.txt": {
+      "bytes": 22,
+      "sha256": "4d1d2bcb13797386e061d3e8378c97c053178a938a95846369d575dcedaf2fcf",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/dropout_rates.txt"
+    },
+    "uci/naval/index_features.txt": {
+      "bytes": 54,
+      "sha256": "555ac770e33416e70b970be100d695bb1de0936caab042ad0c1690aef72b2a04",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/index_features.txt"
+    },
+    "uci/naval/index_target.txt": {
+      "bytes": 4,
+      "sha256": "b7a33ec2d3fa6748259d5a72ed976b7308fa7355fd99818bc0dc12fece595277",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/index_target.txt"
+    },
+    "uci/naval/index_test_0.txt": {
+      "bytes": 7267,
+      "sha256": "df32cf322cf98802eb323d2af624ed267b3da42b41824fa4b9c5b83d3279fc69",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/index_test_0.txt"
+    },
+    "uci/naval/index_test_1.txt": {
+      "bytes": 7260,
+      "sha256": "a346aca13d87edd0d170cad575e039db8fe919e551a202d700ccd2dd88218ea6",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/index_test_1.txt"
+    },
+    "uci/naval/index_test_10.txt": {
+      "bytes": 7255,
+      "sha256": "35c0f326985556bd935df32ed327206fda813ce6822a83b002f0587e93182b73",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/index_test_10.txt"
+    },
+    "uci/naval/index_test_11.txt": {
+      "bytes": 7229,
+      "sha256": "0cf77fe6a5aa6ef902a813a3f85baa8080a333dc6239fef1f42e746fa1e3bcb0",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/index_test_11.txt"
+    },
+    "uci/naval/index_test_12.txt": {
+      "bytes": 7235,
+      "sha256": "13bcda80b1135d8a98f3ad877e3a6efb7eb69248157c9a796cdc3519fd24f428",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/index_test_12.txt"
+    },
+    "uci/naval/index_test_13.txt": {
+      "bytes": 7246,
+      "sha256": "e7c14fe1a3f1216894b7b15575e1171958f99d22e49be6a0809bfe7b624d4d48",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/index_test_13.txt"
+    },
+    "uci/naval/index_test_14.txt": {
+      "bytes": 7234,
+      "sha256": "f34607b9c3ee7534b211f77e36ebdd8af4800b0776d361bc7bfd9cf169613e82",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/index_test_14.txt"
+    },
+    "uci/naval/index_test_15.txt": {
+      "bytes": 7245,
+      "sha256": "629d78732ba56c06eec0af3fb8bb778c41f545c73dff7c92824949d80d946335",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/index_test_15.txt"
+    },
+    "uci/naval/index_test_16.txt": {
+      "bytes": 7245,
+      "sha256": "9836d104d8524a287016355a0190853b8e964dd2d02ef2b0979285afbe50d9c3",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/index_test_16.txt"
+    },
+    "uci/naval/index_test_17.txt": {
+      "bytes": 7246,
+      "sha256": "fbf6be558ca51739d2b12ed5d1a02531fdca198b8802bdebc896dc5ed5b18fc1",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/index_test_17.txt"
+    },
+    "uci/naval/index_test_18.txt": {
+      "bytes": 7233,
+      "sha256": "df5f3a9177bb9565eff14aa78bb6f0eb34bc4f984f00e3364b4844352389c122",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/index_test_18.txt"
+    },
+    "uci/naval/index_test_19.txt": {
+      "bytes": 7239,
+      "sha256": "6ca490937a5b047655030602134d675820ffef76a7f48ebf0295b70ed5aa57ed",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/index_test_19.txt"
+    },
+    "uci/naval/index_test_2.txt": {
+      "bytes": 7222,
+      "sha256": "3e8abf3b98da2d67920cec3ca533740a383189721969657d569311a57d98bb0d",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/index_test_2.txt"
+    },
+    "uci/naval/index_test_3.txt": {
+      "bytes": 7214,
+      "sha256": "69f34abcc394dcd867c6539d7cbb6c74b42a665a63ce4466ded9440107044f5d",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/index_test_3.txt"
+    },
+    "uci/naval/index_test_4.txt": {
+      "bytes": 7264,
+      "sha256": "25d4e783983e23e071a7fbc5df1ed7bad60e9ca2a697f16841481a0950ef7cbd",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/index_test_4.txt"
+    },
+    "uci/naval/index_test_5.txt": {
+      "bytes": 7244,
+      "sha256": "4bad4e92e6f5869c99e3957e5425feb0edd98fcfc27c8086e7f87506acd6560f",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/index_test_5.txt"
+    },
+    "uci/naval/index_test_6.txt": {
+      "bytes": 7247,
+      "sha256": "5fa1fc2690f9e36285053225959d48c2871b701a09adb83c1e3876eb7b242a1e",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/index_test_6.txt"
+    },
+    "uci/naval/index_test_7.txt": {
+      "bytes": 7228,
+      "sha256": "26ce391f2c7c224d689d77f65016f931829b9776e39776a2c67694668b6e454b",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/index_test_7.txt"
+    },
+    "uci/naval/index_test_8.txt": {
+      "bytes": 7223,
+      "sha256": "82774bffd9066beae88a161d5061e63e86d43d1574600b39f3c5eef2a06c3c92",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/index_test_8.txt"
+    },
+    "uci/naval/index_test_9.txt": {
+      "bytes": 7255,
+      "sha256": "b560595d71dd70cde933e5963bbf32af51cf68472483d9222d05b7a8b2216e1e",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/index_test_9.txt"
+    },
+    "uci/naval/index_train_0.txt": {
+      "bytes": 65161,
+      "sha256": "f1aeb936a5cfb6f5a9615984be467786c351848172f12d8d7ce8ea9191268224",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/index_train_0.txt"
+    },
+    "uci/naval/index_train_1.txt": {
+      "bytes": 65168,
+      "sha256": "7944f27a2a2735b4fcc092145c9ad59bed3040f62ed9ff9b5b79853a9a769f23",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/index_train_1.txt"
+    },
+    "uci/naval/index_train_10.txt": {
+      "bytes": 65173,
+      "sha256": "3f9b08ab35b44752090ac6cf9a7aa9d87ba83752437aaf99a001cf751ce1a009",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/index_train_10.txt"
+    },
+    "uci/naval/index_train_11.txt": {
+      "bytes": 65199,
+      "sha256": "ba87e10bd07cd38f3ff018357587a2897bc68c356ed6bcb31380dd59e5fdccf9",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/index_train_11.txt"
+    },
+    "uci/naval/index_train_12.txt": {
+      "bytes": 65193,
+      "sha256": "a3c16d5d11ddbdacae8807802751d93235573eaa270ce72102cd3092da7cd78c",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/index_train_12.txt"
+    },
+    "uci/naval/index_train_13.txt": {
+      "bytes": 65182,
+      "sha256": "0805acafbdd615a76f253b9771ba691734a40b3c64b54e18927f144538096871",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/index_train_13.txt"
+    },
+    "uci/naval/index_train_14.txt": {
+      "bytes": 65194,
+      "sha256": "4f9061d91467eeefa53ddc439c9b0cae4436fc2f4fb1c8f49f578091cedfe9ad",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/index_train_14.txt"
+    },
+    "uci/naval/index_train_15.txt": {
+      "bytes": 65183,
+      "sha256": "b9494c55481ec0042a212ebd6513d6308503e89cf96816d48eb86e8f4ef6d243",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/index_train_15.txt"
+    },
+    "uci/naval/index_train_16.txt": {
+      "bytes": 65183,
+      "sha256": "1763815600706ff43703a891203f1dd41f12c9d75becdb32d0f57ced191e1e69",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/index_train_16.txt"
+    },
+    "uci/naval/index_train_17.txt": {
+      "bytes": 65182,
+      "sha256": "bbcccb659e2589d2ad1fd33a933fe464216173e5898f3d6721f30a35bb9e5cce",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/index_train_17.txt"
+    },
+    "uci/naval/index_train_18.txt": {
+      "bytes": 65195,
+      "sha256": "f0a54a9b7194eb1e09805f4911af83ff4523058e22f93e29073756a24810a7d9",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/index_train_18.txt"
+    },
+    "uci/naval/index_train_19.txt": {
+      "bytes": 65189,
+      "sha256": "098197bed9d2b96fd9ee13fea908d84b09c76a96aac96d1b9c1b7457ede24d40",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/index_train_19.txt"
+    },
+    "uci/naval/index_train_2.txt": {
+      "bytes": 65206,
+      "sha256": "1f92818a2170b4184064e956ce59f005f4f3a8d795950e43219f1940d445ae13",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/index_train_2.txt"
+    },
+    "uci/naval/index_train_3.txt": {
+      "bytes": 65214,
+      "sha256": "549e45b14112745894bb02140bd4cb7b66b5be12698229a0419b9d8f15bbe2c5",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/index_train_3.txt"
+    },
+    "uci/naval/index_train_4.txt": {
+      "bytes": 65164,
+      "sha256": "b857bb885b5be55b4695b743556aec48761720455cf4dc08f192431ba35c8b87",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/index_train_4.txt"
+    },
+    "uci/naval/index_train_5.txt": {
+      "bytes": 65184,
+      "sha256": "17cbc18afff0ee2962f3d40310d0b6f70c408fc1cfb00b170eb07e874988c42f",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/index_train_5.txt"
+    },
+    "uci/naval/index_train_6.txt": {
+      "bytes": 65181,
+      "sha256": "b04da1ecc01ee12406c153e9f6d6323ef9215314394e031bcac3a40e3b355950",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/index_train_6.txt"
+    },
+    "uci/naval/index_train_7.txt": {
+      "bytes": 65200,
+      "sha256": "d7fe6540a9345fec084f630916acbfa37712d8f3e41397492014cd56adcf3a70",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/index_train_7.txt"
+    },
+    "uci/naval/index_train_8.txt": {
+      "bytes": 65205,
+      "sha256": "a432cc233042f3eb29d7a98034fdc687db86f073e5bef4567f726de0999e97f9",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/index_train_8.txt"
+    },
+    "uci/naval/index_train_9.txt": {
+      "bytes": 65173,
+      "sha256": "0c313c3d6cc49ea5d235bc3790c72eac7b5d39dcf4ee18c4a62441484c691c68",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/index_train_9.txt"
+    },
+    "uci/naval/n_epochs.txt": {
+      "bytes": 4,
+      "sha256": "ec185e1b830b1db532bb59fae58e706de8371497b7a26a48795e7b870de6ab69",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/n_epochs.txt"
+    },
+    "uci/naval/n_hidden.txt": {
+      "bytes": 4,
+      "sha256": "45e26aeb4a0e45265193e9293e88a93d9b3c89af4e401cb1812161c4568d0b51",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/n_hidden.txt"
+    },
+    "uci/naval/n_splits.txt": {
+      "bytes": 4,
+      "sha256": "8ce88a8842c1584e3d6871e84e166e3b513c3ce2a9da6166760c7af1645dea29",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/n_splits.txt"
+    },
+    "uci/naval/tau_values.txt": {
+      "bytes": 21,
+      "sha256": "134b3ad1a77c4e8857c2bf35bf8b8f772ad36aa9f7ca9ee16e8c47d27b5c2050",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/naval-propulsion-plant/data/tau_values.txt"
+    },
+    "uci/power/data.txt": {
+      "bytes": 318248,
+      "sha256": "879dd9b26fae6a2eccb2ac1e3f7a7b0a3fc2c58ec78676b9d86d5e78f5ddceec",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/data.txt"
+    },
+    "uci/power/dropout_rates.txt": {
+      "bytes": 22,
+      "sha256": "4d1d2bcb13797386e061d3e8378c97c053178a938a95846369d575dcedaf2fcf",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/dropout_rates.txt"
+    },
+    "uci/power/index_features.txt": {
+      "bytes": 12,
+      "sha256": "604d72a20dc1ff36ec96d8121b8ba048185b4a277e819363664e8355d7410321",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/index_features.txt"
+    },
+    "uci/power/index_target.txt": {
+      "bytes": 3,
+      "sha256": "7c468f5e59f2871b946e051445493bbcace531d597edbbcc9935e7d02d025114",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/index_target.txt"
+    },
+    "uci/power/index_test_0.txt": {
+      "bytes": 5622,
+      "sha256": "d08b1553490e09d92f64503a993218b10102e6cb4c35703e71799e32f28fec7f",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/index_test_0.txt"
+    },
+    "uci/power/index_test_1.txt": {
+      "bytes": 5634,
+      "sha256": "88a712f1bf63c722e2d357fee1382e0a934369c60240de453eb839831911c294",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/index_test_1.txt"
+    },
+    "uci/power/index_test_10.txt": {
+      "bytes": 5618,
+      "sha256": "17e5d3546e9d7cc6270cd88663127b7b4bf46fbbea2a7ea2d6c0ad155796eb14",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/index_test_10.txt"
+    },
+    "uci/power/index_test_11.txt": {
+      "bytes": 5637,
+      "sha256": "5169edbd27ac7f2fd43bfdfb72b82fb683a3152eae9a2638424fd36807a6c3a9",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/index_test_11.txt"
+    },
+    "uci/power/index_test_12.txt": {
+      "bytes": 5633,
+      "sha256": "59d8a0b3767b8fe96699c64761346abdfd3dd51594228670d5e3dcfebcde7efb",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/index_test_12.txt"
+    },
+    "uci/power/index_test_13.txt": {
+      "bytes": 5623,
+      "sha256": "f1d165300e484e833f0fc654bcfa103284457506a1c83ca06cfa65ff431f6804",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/index_test_13.txt"
+    },
+    "uci/power/index_test_14.txt": {
+      "bytes": 5641,
+      "sha256": "e416b1cbb6df5eab6b61a20b7588b66c1a15851a05564149b3aa867aaaab658a",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/index_test_14.txt"
+    },
+    "uci/power/index_test_15.txt": {
+      "bytes": 5640,
+      "sha256": "1f12b425c28f0a355913caa3e57ac161ef313663bd419ecd3d10af920ea7cc2b",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/index_test_15.txt"
+    },
+    "uci/power/index_test_16.txt": {
+      "bytes": 5649,
+      "sha256": "c9f34289af92f5e883763e211fa8a09f436c4d883d1865e0cf21b2cb253e5e05",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/index_test_16.txt"
+    },
+    "uci/power/index_test_17.txt": {
+      "bytes": 5632,
+      "sha256": "feca15656b3009052d93a4fddf9139f9b24a800adbe08278724acfef336fb232",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/index_test_17.txt"
+    },
+    "uci/power/index_test_18.txt": {
+      "bytes": 5647,
+      "sha256": "69b524a386dce0ecb13d36c981a6864d89acbf417c21040d5094684445ba50ab",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/index_test_18.txt"
+    },
+    "uci/power/index_test_19.txt": {
+      "bytes": 5649,
+      "sha256": "3d18992f03e78d1a9b2f3fbda42b0225fa44de9abeb6ed391f6249c2efcb9b61",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/index_test_19.txt"
+    },
+    "uci/power/index_test_2.txt": {
+      "bytes": 5616,
+      "sha256": "c2cbb7cc34e1699778fbcd7ee5de1361afef39f88dc8cb547e6c9137a5c3a2da",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/index_test_2.txt"
+    },
+    "uci/power/index_test_3.txt": {
+      "bytes": 5637,
+      "sha256": "452984459bc6bd1208cf5650bf44612d3df4693e54f6ef18cfdef3c6a50a4431",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/index_test_3.txt"
+    },
+    "uci/power/index_test_4.txt": {
+      "bytes": 5622,
+      "sha256": "0a8db2f612539a4a23045b6115bd44fff2b0993670adae0edfa52e321cf7cb21",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/index_test_4.txt"
+    },
+    "uci/power/index_test_5.txt": {
+      "bytes": 5651,
+      "sha256": "02226771d01a34dcef0621a56e106c6e18b4fbe2a44d266940e7a5f5f710ab99",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/index_test_5.txt"
+    },
+    "uci/power/index_test_6.txt": {
+      "bytes": 5610,
+      "sha256": "687f45cb06de1a46c4c2c29c1ccee6d03ffd630033a5e1250a8fd30a0ee707aa",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/index_test_6.txt"
+    },
+    "uci/power/index_test_7.txt": {
+      "bytes": 5634,
+      "sha256": "15f8f1a4e7b85f38fbe724c0268ba7e56b353d73041519d6f9cd7a4fbd96a4fe",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/index_test_7.txt"
+    },
+    "uci/power/index_test_8.txt": {
+      "bytes": 5623,
+      "sha256": "b62b5b0d213e9149129247f0aa2867872d61f1d92e0248a88e0cc1e052828c94",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/index_test_8.txt"
+    },
+    "uci/power/index_test_9.txt": {
+      "bytes": 5631,
+      "sha256": "0e143ea5222de65855ce78d36363d26fa04f43212e3648edcc98248bed2a42e7",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/index_test_9.txt"
+    },
+    "uci/power/index_train_0.txt": {
+      "bytes": 50676,
+      "sha256": "576e8e94dae2a8a2f3e8f90f2f0aa9398b7fbeab19c77f8674f1048f80396eab",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/index_train_0.txt"
+    },
+    "uci/power/index_train_1.txt": {
+      "bytes": 50664,
+      "sha256": "b85df366fca40f67f1a74557d3b9991a602ef95b7a8dd50b2de17cad3c4a522c",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/index_train_1.txt"
+    },
+    "uci/power/index_train_10.txt": {
+      "bytes": 50680,
+      "sha256": "4f87e8842a65ca5bdc2e9834ee6b90bdf84636a5f6156dde0a1c7f881dcd39d0",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/index_train_10.txt"
+    },
+    "uci/power/index_train_11.txt": {
+      "bytes": 50661,
+      "sha256": "8283aa353ff68f35b100ed6fe4a9258fdd0884e0ce47eed334b2619754ca4b54",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/index_train_11.txt"
+    },
+    "uci/power/index_train_12.txt": {
+      "bytes": 50665,
+      "sha256": "183a289a9c9255d761fd7b4e3b264da866d9fa21329c2d458ce5d94cbc2bf1ae",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/index_train_12.txt"
+    },
+    "uci/power/index_train_13.txt": {
+      "bytes": 50675,
+      "sha256": "f224532c425edad5829f0e12fe2e7a9133317cfb7083333b2116a24a3bd2d24e",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/index_train_13.txt"
+    },
+    "uci/power/index_train_14.txt": {
+      "bytes": 50657,
+      "sha256": "b986c1d5623ea1dd63dbc6bd7f58f1ae64dd9a82305abd22c2968fe5273d8c31",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/index_train_14.txt"
+    },
+    "uci/power/index_train_15.txt": {
+      "bytes": 50658,
+      "sha256": "bcdcf386952bf7ea9e347e186782ec5078d95f7fd11783337f1d938d7871fe1a",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/index_train_15.txt"
+    },
+    "uci/power/index_train_16.txt": {
+      "bytes": 50649,
+      "sha256": "0d95f127fb3d7cf4cdd8884e4c36a796beb291de253de43ba04c2bbb0be9ceb9",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/index_train_16.txt"
+    },
+    "uci/power/index_train_17.txt": {
+      "bytes": 50666,
+      "sha256": "370fe854ad6222a43a1a5e1588d943aa93d657483681244961ac8001a2a8b496",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/index_train_17.txt"
+    },
+    "uci/power/index_train_18.txt": {
+      "bytes": 50651,
+      "sha256": "c4e0e5192b4219ed745ac3766c9db2cce682a7e8ffe3baffe4d7cfe060d9ab98",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/index_train_18.txt"
+    },
+    "uci/power/index_train_19.txt": {
+      "bytes": 50649,
+      "sha256": "f16b37944596b44369d692fc227396ab7a7c4e7396153892e2d725b8b1cde2e1",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/index_train_19.txt"
+    },
+    "uci/power/index_train_2.txt": {
+      "bytes": 50682,
+      "sha256": "8168b2a20d589fa4b5017de4d6dc872ef9c0126fa07163672f31d312c16777b1",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/index_train_2.txt"
+    },
+    "uci/power/index_train_3.txt": {
+      "bytes": 50661,
+      "sha256": "565c5048636819a37af14184ef125213f43436ec7119d73b7daaae980a031a20",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/index_train_3.txt"
+    },
+    "uci/power/index_train_4.txt": {
+      "bytes": 50676,
+      "sha256": "25c911fd7a98a50a92f53c00dae538b48ccdcc8b585d71cceacb4df2d2da9574",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/index_train_4.txt"
+    },
+    "uci/power/index_train_5.txt": {
+      "bytes": 50647,
+      "sha256": "1ff2be8f55e64b52764c20702b30f43da9fdbc9856fc2c92d3d3aef2ba1ca98b",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/index_train_5.txt"
+    },
+    "uci/power/index_train_6.txt": {
+      "bytes": 50688,
+      "sha256": "c2d769160ed2126d4933f95429b8a72a37bfbe08b866de15876cc0127e547d68",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/index_train_6.txt"
+    },
+    "uci/power/index_train_7.txt": {
+      "bytes": 50664,
+      "sha256": "645271dbf82ea798b116416300bbb9c3cb99b54c029ea58f9c0a31c75d112a34",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/index_train_7.txt"
+    },
+    "uci/power/index_train_8.txt": {
+      "bytes": 50675,
+      "sha256": "10d7d8bb764c2fe19514ef96197d4e14ceb9d32879267bfd0ed3ab5125704c3d",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/index_train_8.txt"
+    },
+    "uci/power/index_train_9.txt": {
+      "bytes": 50667,
+      "sha256": "dd8713b287e9184d1e55c13f2ac5c12873532511319ce4d94a4c8aebc05bbd3c",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/index_train_9.txt"
+    },
+    "uci/power/n_epochs.txt": {
+      "bytes": 4,
+      "sha256": "ec185e1b830b1db532bb59fae58e706de8371497b7a26a48795e7b870de6ab69",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/n_epochs.txt"
+    },
+    "uci/power/n_hidden.txt": {
+      "bytes": 4,
+      "sha256": "45e26aeb4a0e45265193e9293e88a93d9b3c89af4e401cb1812161c4568d0b51",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/n_hidden.txt"
+    },
+    "uci/power/n_splits.txt": {
+      "bytes": 4,
+      "sha256": "8ce88a8842c1584e3d6871e84e166e3b513c3ce2a9da6166760c7af1645dea29",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/n_splits.txt"
+    },
+    "uci/power/tau_values.txt": {
+      "bytes": 17,
+      "sha256": "71835727345aa544885a570fbb0a8756402039c00e9270c81d31ca70769ea044",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/power-plant/data/tau_values.txt"
+    },
+    "uci/protein/data.txt": {
+      "bytes": 3574388,
+      "sha256": "362fe356e4a0cf733bc326b567251693b7934ee0d74175d120297c2da0e72331",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/protein-tertiary-structure/data/data.txt"
+    },
+    "uci/protein/dropout_rates.txt": {
+      "bytes": 22,
+      "sha256": "4d1d2bcb13797386e061d3e8378c97c053178a938a95846369d575dcedaf2fcf",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/protein-tertiary-structure/data/dropout_rates.txt"
+    },
+    "uci/protein/index_features.txt": {
+      "bytes": 27,
+      "sha256": "b00fba46b3f23eac32d37e72aca4e8cb3291f76fb9740ef67f19dd110529437e",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/protein-tertiary-structure/data/index_features.txt"
+    },
+    "uci/protein/index_target.txt": {
+      "bytes": 3,
+      "sha256": "69fa4dd4fdc0b43ba7ca7c997539c4500f03ab9b220228e2b1e97bd305397806",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/protein-tertiary-structure/data/index_target.txt"
+    },
+    "uci/protein/index_test_0.txt": {
+      "bytes": 30930,
+      "sha256": "33153bf6d8c12c05939c15b7b401848f83d2000c2a2eb3b38cf417f731bd7b93",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/protein-tertiary-structure/data/index_test_0.txt"
+    },
+    "uci/protein/index_test_1.txt": {
+      "bytes": 30892,
+      "sha256": "65b5965e038448fb9f470a1e406016eb78c91da862fa3844adf72ee15f6f2b58",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/protein-tertiary-structure/data/index_test_1.txt"
+    },
+    "uci/protein/index_test_2.txt": {
+      "bytes": 30858,
+      "sha256": "5756f00577c018f2757e64bc8ba44ad3a9e5e7de6d7b221cd533bc0b2021cefc",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/protein-tertiary-structure/data/index_test_2.txt"
+    },
+    "uci/protein/index_test_3.txt": {
+      "bytes": 30904,
+      "sha256": "5b83ed056f0ff9c9a3a9801acee9804db4ef25240acdca232ea0521df1d4ce41",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/protein-tertiary-structure/data/index_test_3.txt"
+    },
+    "uci/protein/index_test_4.txt": {
+      "bytes": 30892,
+      "sha256": "92dbe097c466b54a102dc082dea2576ea3eb6a796fff73d38e92f3a603aa5b66",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/protein-tertiary-structure/data/index_test_4.txt"
+    },
+    "uci/protein/index_train_0.txt": {
+      "bytes": 278070,
+      "sha256": "f9325a979f410dd740f050dc3bbae7b4b1114ac824860b08c55869cfcc54d3ab",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/protein-tertiary-structure/data/index_train_0.txt"
+    },
+    "uci/protein/index_train_1.txt": {
+      "bytes": 278108,
+      "sha256": "0739cc777520a9ba0bd16e278048ac387a84bedda070f76078145f5a92e1696d",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/protein-tertiary-structure/data/index_train_1.txt"
+    },
+    "uci/protein/index_train_2.txt": {
+      "bytes": 278142,
+      "sha256": "f06386eaefa87189c35f2c0e15c2f5b29cfa2186c9b84ff1639c788b80865889",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/protein-tertiary-structure/data/index_train_2.txt"
+    },
+    "uci/protein/index_train_3.txt": {
+      "bytes": 278096,
+      "sha256": "c8037413954f8c006dd5b46dc2be6464e1aac50135e789042fa37ac01ac3545a",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/protein-tertiary-structure/data/index_train_3.txt"
+    },
+    "uci/protein/index_train_4.txt": {
+      "bytes": 278108,
+      "sha256": "2d41d6eafcbe3798b82b02bb0f4b9ced0cdefb45dbbf2fc52e32eb23c1de350b",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/protein-tertiary-structure/data/index_train_4.txt"
+    },
+    "uci/protein/n_epochs.txt": {
+      "bytes": 4,
+      "sha256": "8ce88a8842c1584e3d6871e84e166e3b513c3ce2a9da6166760c7af1645dea29",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/protein-tertiary-structure/data/n_epochs.txt"
+    },
+    "uci/protein/n_hidden.txt": {
+      "bytes": 5,
+      "sha256": "90b53df56816c127246136d4403aba3b26cec599b2b950fb2ba78d6c1fb4e6bf",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/protein-tertiary-structure/data/n_hidden.txt"
+    },
+    "uci/protein/n_splits.txt": {
+      "bytes": 3,
+      "sha256": "7fb2aaeaf3eef66b52db104118c30f62899f5f0df520350a94a8fcb843c0dfdf",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/protein-tertiary-structure/data/n_splits.txt"
+    },
+    "uci/protein/tau_values.txt": {
+      "bytes": 20,
+      "sha256": "f10a24e923269e809570c27a5bc1943a8e8eda936aec1bc6d2644cd530c14842",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/protein-tertiary-structure/data/tau_values.txt"
+    },
+    "uci/wine/data.txt": {
+      "bytes": 85626,
+      "sha256": "801f73b363d7bdd6866bd84bc5ff9d5dc6402e43d01a26a1dd9cc0b612bbcee7",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/data.txt"
+    },
+    "uci/wine/dropout_rates.txt": {
+      "bytes": 22,
+      "sha256": "4d1d2bcb13797386e061d3e8378c97c053178a938a95846369d575dcedaf2fcf",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/dropout_rates.txt"
+    },
+    "uci/wine/index_features.txt": {
+      "bytes": 34,
+      "sha256": "84d6f4c44f9541f188508a46337af0f7d817e05c618b0c9d135fb6bb5fffea0b",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/index_features.txt"
+    },
+    "uci/wine/index_target.txt": {
+      "bytes": 4,
+      "sha256": "412a8da13330793d63a3a17bed32c76be361edad27fe0f6a0ceb144d3f0aa50e",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/index_target.txt"
+    },
+    "uci/wine/index_test_0.txt": {
+      "bytes": 863,
+      "sha256": "329e6e8ec28e96387da5dc4d0a67d9aee0dcbecfa2a9b2dc81d8da83f549336b",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/index_test_0.txt"
+    },
+    "uci/wine/index_test_1.txt": {
+      "bytes": 855,
+      "sha256": "24e9767b160ba13d775e9fb27a73b2e6715fe2768a0599906efb2634121057f5",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/index_test_1.txt"
+    },
+    "uci/wine/index_test_10.txt": {
+      "bytes": 837,
+      "sha256": "e28402fd81b8bf8d34bee6989a1251df4347562fb17029f7221d37a0e7086f29",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/index_test_10.txt"
+    },
+    "uci/wine/index_test_11.txt": {
+      "bytes": 857,
+      "sha256": "4d2ab3d91b4083d1d9ea2c1b5cd41d8ff425444ccdcfac5a42ece5debd8da22f",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/index_test_11.txt"
+    },
+    "uci/wine/index_test_12.txt": {
+      "bytes": 862,
+      "sha256": "8edd8e879476b2289ceccd55517a8fb36b2fd776e1b91b8286c2782694f0b657",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/index_test_12.txt"
+    },
+    "uci/wine/index_test_13.txt": {
+      "bytes": 854,
+      "sha256": "306ebcea7e575d587f8525ac5cc210cd273191ab81bd37e04197d2ff2de3090a",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/index_test_13.txt"
+    },
+    "uci/wine/index_test_14.txt": {
+      "bytes": 848,
+      "sha256": "47dfc627633ebfb583975b289287ef0aff4e4352ad365ecb382eb8c386cbe59c",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/index_test_14.txt"
+    },
+    "uci/wine/index_test_15.txt": {
+      "bytes": 838,
+      "sha256": "9a4ab0362ee7267cf4a6a1da729d027780f5a099c6ced00ff37ecbf1f1e36520",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/index_test_15.txt"
+    },
+    "uci/wine/index_test_16.txt": {
+      "bytes": 853,
+      "sha256": "c8f5e02a90e50c481c309d64cb18a90546a913e58e412091c3db76701bcf75f9",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/index_test_16.txt"
+    },
+    "uci/wine/index_test_17.txt": {
+      "bytes": 861,
+      "sha256": "3bf8db7fa4ebc59b0687b163a130a908208a2ae24c004dbc56bd7d92981646f8",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/index_test_17.txt"
+    },
+    "uci/wine/index_test_18.txt": {
+      "bytes": 853,
+      "sha256": "4ca2fc6a0e9511a4ce6b6dbf75a086d8c3046d7c73c2e4ab79afc82b18a39089",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/index_test_18.txt"
+    },
+    "uci/wine/index_test_19.txt": {
+      "bytes": 855,
+      "sha256": "3acc4778b8c1f5dfe37123d793a4488302028fccc4d64ceea014a7830f8a76cc",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/index_test_19.txt"
+    },
+    "uci/wine/index_test_2.txt": {
+      "bytes": 852,
+      "sha256": "95faf803a0ef51e213e8d7f4c979163837643b126f78a73664cb5af3c0c6587a",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/index_test_2.txt"
+    },
+    "uci/wine/index_test_3.txt": {
+      "bytes": 843,
+      "sha256": "d3a705f346fb357c08e4e238ff85d946c69b325b3c10f7a353d38c106bcd0e87",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/index_test_3.txt"
+    },
+    "uci/wine/index_test_4.txt": {
+      "bytes": 856,
+      "sha256": "9931458104e8b79d91c54b5d689022110f843314d787f3248b529bbe338af6b1",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/index_test_4.txt"
+    },
+    "uci/wine/index_test_5.txt": {
+      "bytes": 835,
+      "sha256": "c65ea9c0828d76c38ada99b6f1f56852db8e4ec0028b42310fd7e729eb7c5397",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/index_test_5.txt"
+    },
+    "uci/wine/index_test_6.txt": {
+      "bytes": 847,
+      "sha256": "8c047080a7ffa8e3d92681790ea5dcdda9fdbfe41293abdd055fd8c7c27bb20a",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/index_test_6.txt"
+    },
+    "uci/wine/index_test_7.txt": {
+      "bytes": 853,
+      "sha256": "23a502eaadc147163daee0f1cb78d1799d1088df2f123e85f373c891f9b3bca7",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/index_test_7.txt"
+    },
+    "uci/wine/index_test_8.txt": {
+      "bytes": 859,
+      "sha256": "7c0d5ee386ad698fc5f575e05691461171f65550f405ad1ed0a3cb27b4ee625b",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/index_test_8.txt"
+    },
+    "uci/wine/index_test_9.txt": {
+      "bytes": 841,
+      "sha256": "f1ad01ab668611824e48be277adcf60833282b7d3ed696137263ac43191ff14c",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/index_test_9.txt"
+    },
+    "uci/wine/index_train_0.txt": {
+      "bytes": 7621,
+      "sha256": "e77a8a0373dcb418a8635349b9efd0489bacc2eea03987787174c301e2ef8a53",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/index_train_0.txt"
+    },
+    "uci/wine/index_train_1.txt": {
+      "bytes": 7629,
+      "sha256": "2a7c7c2ebd9bbf785edef498efc163e11f8834816d6c67482796634b926f8196",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/index_train_1.txt"
+    },
+    "uci/wine/index_train_10.txt": {
+      "bytes": 7647,
+      "sha256": "7549f4cd16a471d40cec1d9c388dcdab69e835eda77b1059484f8701df8802b1",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/index_train_10.txt"
+    },
+    "uci/wine/index_train_11.txt": {
+      "bytes": 7627,
+      "sha256": "b529d0922259c439bcf71fa891c6e8dc5eea0c2a84e599060d7f47ec4732df71",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/index_train_11.txt"
+    },
+    "uci/wine/index_train_12.txt": {
+      "bytes": 7622,
+      "sha256": "f2cfa8222e4c47a25cd4842136df7cfb8999fa9d7d24c07f10c50e1c0de34f62",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/index_train_12.txt"
+    },
+    "uci/wine/index_train_13.txt": {
+      "bytes": 7630,
+      "sha256": "19ee87d2e3289dcbbe1e6bfaa6cd072c25af1c2bc05cade24cce9527904dca4d",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/index_train_13.txt"
+    },
+    "uci/wine/index_train_14.txt": {
+      "bytes": 7636,
+      "sha256": "db7f71afd37fd884b76ffd082867b2f7eef2018b39bb0629e5b6565dc7e93275",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/index_train_14.txt"
+    },
+    "uci/wine/index_train_15.txt": {
+      "bytes": 7646,
+      "sha256": "fc880966639b7d9a60f2e7bbef1cfc7dbbac372b9218616a4b6d7c83ebb000b6",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/index_train_15.txt"
+    },
+    "uci/wine/index_train_16.txt": {
+      "bytes": 7631,
+      "sha256": "d494fc8daed314aacebea25dc097b0147b4b03ad062409577844a6744bfeb7a5",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/index_train_16.txt"
+    },
+    "uci/wine/index_train_17.txt": {
+      "bytes": 7623,
+      "sha256": "1f825b150d6c83793167f26b3919bcb193176a1a0ec4bf1e03a4e776089aae46",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/index_train_17.txt"
+    },
+    "uci/wine/index_train_18.txt": {
+      "bytes": 7631,
+      "sha256": "b130b4651e75a7c3659fc422b5b8cc64c5a53dd6eb4733cd6406edc75a433aa0",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/index_train_18.txt"
+    },
+    "uci/wine/index_train_19.txt": {
+      "bytes": 7629,
+      "sha256": "db76378ea142c44c9fce31ff6bbf3ac06c0aa5c05d28865a8adf7d2d1ee310cb",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/index_train_19.txt"
+    },
+    "uci/wine/index_train_2.txt": {
+      "bytes": 7632,
+      "sha256": "27c6b3d55625064cde382461bdacdbfb46a92af414e3b73180f42418e43da786",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/index_train_2.txt"
+    },
+    "uci/wine/index_train_3.txt": {
+      "bytes": 7641,
+      "sha256": "d2aca2ff49c22c2abf115e67838c8ea8907117fb982cb707754188362b3429af",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/index_train_3.txt"
+    },
+    "uci/wine/index_train_4.txt": {
+      "bytes": 7628,
+      "sha256": "eb22e62616ed4610afbeda78bdd18fe786b6d3af372717a37acd87ffac57ec5d",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/index_train_4.txt"
+    },
+    "uci/wine/index_train_5.txt": {
+      "bytes": 7649,
+      "sha256": "dbb79a462acf426661a8e3042ef9b105e6d1de5a268d7bb7ab92aee6606bff18",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/index_train_5.txt"
+    },
+    "uci/wine/index_train_6.txt": {
+      "bytes": 7637,
+      "sha256": "f593c8d2c477859c513e6d78229f51460052ada7539b13df64779c28a147f18b",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/index_train_6.txt"
+    },
+    "uci/wine/index_train_7.txt": {
+      "bytes": 7631,
+      "sha256": "29765fbc182b9f9253b0fb980a74eb977b55ed90786d6912e63f92d6b5a15e43",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/index_train_7.txt"
+    },
+    "uci/wine/index_train_8.txt": {
+      "bytes": 7625,
+      "sha256": "4391af0558b0aec63625077ca76a71376fc16054171a6c75920c766583b489d4",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/index_train_8.txt"
+    },
+    "uci/wine/index_train_9.txt": {
+      "bytes": 7643,
+      "sha256": "7ed5c623f83acdf0a669fa4f70e79e58b56d04da5cf2addaf13f7c42eca7ff39",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/index_train_9.txt"
+    },
+    "uci/wine/n_epochs.txt": {
+      "bytes": 4,
+      "sha256": "ec185e1b830b1db532bb59fae58e706de8371497b7a26a48795e7b870de6ab69",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/n_epochs.txt"
+    },
+    "uci/wine/n_hidden.txt": {
+      "bytes": 4,
+      "sha256": "45e26aeb4a0e45265193e9293e88a93d9b3c89af4e401cb1812161c4568d0b51",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/n_hidden.txt"
+    },
+    "uci/wine/n_splits.txt": {
+      "bytes": 4,
+      "sha256": "8ce88a8842c1584e3d6871e84e166e3b513c3ce2a9da6166760c7af1645dea29",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/n_splits.txt"
+    },
+    "uci/wine/tau_values.txt": {
+      "bytes": 15,
+      "sha256": "be61fa71a8e012b40cb2b7b271abca9605b948857e5942d29a00655d1eb2cca3",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/wine-quality-red/data/tau_values.txt"
+    },
+    "uci/yacht/data.txt": {
+      "bytes": 11796,
+      "sha256": "7c5dc2b809db27029222c07ab74555824d58480b4eaad79510f51d04c63a44ef",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/data.txt"
+    },
+    "uci/yacht/dropout_rates.txt": {
+      "bytes": 22,
+      "sha256": "4d1d2bcb13797386e061d3e8378c97c053178a938a95846369d575dcedaf2fcf",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/dropout_rates.txt"
+    },
+    "uci/yacht/index_features.txt": {
+      "bytes": 18,
+      "sha256": "cf8ad1d080b9016be5316199f8fb3567197fc86c8f7375aeed9f49eb3abab1eb",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/index_features.txt"
+    },
+    "uci/yacht/index_target.txt": {
+      "bytes": 3,
+      "sha256": "92961e9752250efa971147344b22295db32d7b75e940e0971e5fb34f21d0bc67",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/index_target.txt"
+    },
+    "uci/yacht/index_test_0.txt": {
+      "bytes": 144,
+      "sha256": "ed7aaf5cbdff8b5ceffd2d9c6ca088d01c4b88693248ba19b8efae85bd79fd61",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/index_test_0.txt"
+    },
+    "uci/yacht/index_test_1.txt": {
+      "bytes": 148,
+      "sha256": "7a1575cf35a3bc0839da352996578072f84c853155551f9c1f962fefbcc3bde0",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/index_test_1.txt"
+    },
+    "uci/yacht/index_test_10.txt": {
+      "bytes": 148,
+      "sha256": "3dddd7fbc2a28251c846f4bd8f05bd435e199b1692c2902d6452c80962bea950",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/index_test_10.txt"
+    },
+    "uci/yacht/index_test_11.txt": {
+      "bytes": 142,
+      "sha256": "d69a0885b4506305c2a2fed8b41d02662aadefdd151c6dbcf760d7c45fe3e35e",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/index_test_11.txt"
+    },
+    "uci/yacht/index_test_12.txt": {
+      "bytes": 142,
+      "sha256": "6f0ae285d48d04cb16219af0807538ea11fc6d280a4b0f1d4c126b1ca16721eb",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/index_test_12.txt"
+    },
+    "uci/yacht/index_test_13.txt": {
+      "bytes": 146,
+      "sha256": "66058e5bde9ef5643246fe244ba92e36ea144b487389167081e994519b8c70a7",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/index_test_13.txt"
+    },
+    "uci/yacht/index_test_14.txt": {
+      "bytes": 143,
+      "sha256": "59c0e1d343cf1eabb36a244c1a02cbcc7ebc59f71226d86cae7bf9378448a34c",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/index_test_14.txt"
+    },
+    "uci/yacht/index_test_15.txt": {
+      "bytes": 148,
+      "sha256": "2c4dc89e56c476ccbf8d4ade857d071dc8f29e30370850aecb0be67604df4742",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/index_test_15.txt"
+    },
+    "uci/yacht/index_test_16.txt": {
+      "bytes": 150,
+      "sha256": "f46375d5de2f8a7427add3d376da3786daad1bb5bbc646f577c82313726408bb",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/index_test_16.txt"
+    },
+    "uci/yacht/index_test_17.txt": {
+      "bytes": 141,
+      "sha256": "d262b0279326256a2cf2f8f8c810f1bd6ad1bc732745be79a49714069de6b32b",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/index_test_17.txt"
+    },
+    "uci/yacht/index_test_18.txt": {
+      "bytes": 145,
+      "sha256": "d2d2fe10c1b27f9d0aa24806ea18101609019e7235fa991a8940c81821502839",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/index_test_18.txt"
+    },
+    "uci/yacht/index_test_19.txt": {
+      "bytes": 141,
+      "sha256": "a09599770e96c6640744d0aaab77d8242557ca23d2e0ff67180f08dd59b60a68",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/index_test_19.txt"
+    },
+    "uci/yacht/index_test_2.txt": {
+      "bytes": 145,
+      "sha256": "41939d7fdceee2b5361ed7795b7546719abbffc9e43c2c2263bfb09f352949ba",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/index_test_2.txt"
+    },
+    "uci/yacht/index_test_3.txt": {
+      "bytes": 148,
+      "sha256": "6d65fead1bee65bd84ee1dad9d2829ae5695805e80a118933ec5da1698f52932",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/index_test_3.txt"
+    },
+    "uci/yacht/index_test_4.txt": {
+      "bytes": 144,
+      "sha256": "999b390af3b2a50502fa9613ebe5ca0ff2cb2863549c0de4c9f523120a2329d4",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/index_test_4.txt"
+    },
+    "uci/yacht/index_test_5.txt": {
+      "bytes": 143,
+      "sha256": "8b10bbf91407acda21884586cecde4d18e6dbe0f04a2b3d4ee83927221175eb7",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/index_test_5.txt"
+    },
+    "uci/yacht/index_test_6.txt": {
+      "bytes": 139,
+      "sha256": "bf523b12619683ced60a119c08cef0fe7a6a916acbe19712122ce730a7fefca8",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/index_test_6.txt"
+    },
+    "uci/yacht/index_test_7.txt": {
+      "bytes": 145,
+      "sha256": "d4825b3fd6474aaea55242acee6578d6ac621360a802bec9eaa91bd1821ef4b9",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/index_test_7.txt"
+    },
+    "uci/yacht/index_test_8.txt": {
+      "bytes": 144,
+      "sha256": "a1f711bad176db2e243f0bce18185f9e1a399fc477d38d041896a40f17686131",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/index_test_8.txt"
+    },
+    "uci/yacht/index_test_9.txt": {
+      "bytes": 146,
+      "sha256": "c9cc5f1579294a0e93bcf7e8148c325a5fa0e7d78331bbc03537107155763db8",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/index_test_9.txt"
+    },
+    "uci/yacht/index_train_0.txt": {
+      "bytes": 1286,
+      "sha256": "597b16931b08991afd9896e4a42cb3df2a0186ade409ece7789bd2773bc6cf6b",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/index_train_0.txt"
+    },
+    "uci/yacht/index_train_1.txt": {
+      "bytes": 1282,
+      "sha256": "9e87d65f58dd52c5ed24a31e7e22da9cbf7d133831a02e18ad842f768abda529",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/index_train_1.txt"
+    },
+    "uci/yacht/index_train_10.txt": {
+      "bytes": 1282,
+      "sha256": "1d972a208710f1dc7e5cc63f067b9b9cdb1e599c4f5a293bda926c985cfe73a8",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/index_train_10.txt"
+    },
+    "uci/yacht/index_train_11.txt": {
+      "bytes": 1288,
+      "sha256": "0e4076f3ce6d37c4458974b3ebbc39e0baeeba7dc974f682334b072fb9932248",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/index_train_11.txt"
+    },
+    "uci/yacht/index_train_12.txt": {
+      "bytes": 1288,
+      "sha256": "4d0911eeacdba66f8f136715d2cbea08a338ba488a8c5582bdf7ed780152576a",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/index_train_12.txt"
+    },
+    "uci/yacht/index_train_13.txt": {
+      "bytes": 1284,
+      "sha256": "c0863553c768988de2e0eaf7ba57860aa0440ced8e1f1e62e2982b7d1f823cd5",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/index_train_13.txt"
+    },
+    "uci/yacht/index_train_14.txt": {
+      "bytes": 1287,
+      "sha256": "583065be260c97c1fa0c1f2e9ee4395a2b3fd39af72f69fa1863591669101cd6",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/index_train_14.txt"
+    },
+    "uci/yacht/index_train_15.txt": {
+      "bytes": 1282,
+      "sha256": "78b157ed5482f1ed3cd47b593dd80c774739a0ef898f74ea3a8bffe52aecdd5f",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/index_train_15.txt"
+    },
+    "uci/yacht/index_train_16.txt": {
+      "bytes": 1280,
+      "sha256": "a321b03ee2102e17d5a61a0d4fcc067f06ff396a19075c947bf9d5a3bd20aaae",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/index_train_16.txt"
+    },
+    "uci/yacht/index_train_17.txt": {
+      "bytes": 1289,
+      "sha256": "b930950f546045daa514bfe6ed54db5e67944c6bd32e6e03dc6fb000f985e1db",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/index_train_17.txt"
+    },
+    "uci/yacht/index_train_18.txt": {
+      "bytes": 1285,
+      "sha256": "62a559b9aa0de6156219bf53562311104ff781b9a0c454c79245bcb4acfb24db",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/index_train_18.txt"
+    },
+    "uci/yacht/index_train_19.txt": {
+      "bytes": 1289,
+      "sha256": "0cb11b46bf134e1182bd14b76af1fe8aef3fcad87357de536fbd0933e313d5fe",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/index_train_19.txt"
+    },
+    "uci/yacht/index_train_2.txt": {
+      "bytes": 1285,
+      "sha256": "c2d10a63c9ad2c7d0079a64f187eb0f7e6b47222a2c6f5349e1db46a2f9c1541",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/index_train_2.txt"
+    },
+    "uci/yacht/index_train_3.txt": {
+      "bytes": 1282,
+      "sha256": "3c550fd79bc38750eb9532381a197240f8e1b783a80d56a9c23aeb5261ca4396",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/index_train_3.txt"
+    },
+    "uci/yacht/index_train_4.txt": {
+      "bytes": 1286,
+      "sha256": "93a98575094b7a553b960d8d8d4c929d34579ec1034bac89e048cd04180babc6",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/index_train_4.txt"
+    },
+    "uci/yacht/index_train_5.txt": {
+      "bytes": 1287,
+      "sha256": "a0092e393265e544c09808491457cf4a9c3c0e5e657deb96b6b6cd0a32e164a2",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/index_train_5.txt"
+    },
+    "uci/yacht/index_train_6.txt": {
+      "bytes": 1291,
+      "sha256": "c96b40b3cdbd1b868f75adc2b5ee8a97aa3fb24d61e0f8565721cbabce13f0c7",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/index_train_6.txt"
+    },
+    "uci/yacht/index_train_7.txt": {
+      "bytes": 1285,
+      "sha256": "f92038f654bb9ed5116af3f295d589953fadec6c22ec2c4096261c3947d97e2b",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/index_train_7.txt"
+    },
+    "uci/yacht/index_train_8.txt": {
+      "bytes": 1286,
+      "sha256": "374b949dcdd6774e0086dfea1ea797465201aee6b6f33c51f53001fa7013bc13",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/index_train_8.txt"
+    },
+    "uci/yacht/index_train_9.txt": {
+      "bytes": 1284,
+      "sha256": "076d4233b0dd489654b429266cfae0a53818ff1a78431178c35d11892639d72f",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/index_train_9.txt"
+    },
+    "uci/yacht/n_epochs.txt": {
+      "bytes": 4,
+      "sha256": "ec185e1b830b1db532bb59fae58e706de8371497b7a26a48795e7b870de6ab69",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/n_epochs.txt"
+    },
+    "uci/yacht/n_hidden.txt": {
+      "bytes": 4,
+      "sha256": "45e26aeb4a0e45265193e9293e88a93d9b3c89af4e401cb1812161c4568d0b51",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/n_hidden.txt"
+    },
+    "uci/yacht/n_splits.txt": {
+      "bytes": 4,
+      "sha256": "8ce88a8842c1584e3d6871e84e166e3b513c3ce2a9da6166760c7af1645dea29",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/n_splits.txt"
+    },
+    "uci/yacht/tau_values.txt": {
+      "bytes": 17,
+      "sha256": "1de38b0d7e9b7f8304aefd0699eb50f8b889a48cced0d0ca6a5c28584da66809",
+      "url": "https://raw.githubusercontent.com/yaringal/DropoutUncertaintyExps/6eb4497628d12b0f300f4b4f6bdc386bebad565c/UCI_Datasets/yacht/data/tau_values.txt"
+    }
+  },
+  "generated_at": "2026-11-04T05:46:10+00:00",
+  "meta": {
+    "ett/ETTh1": {
+      "columns": [
+        "date",
+        "HUFL",
+        "HULL",
+        "MUFL",
+        "MULL",
+        "LUFL",
+        "LULL",
+        "OT"
+      ],
+      "n_rows": 17420
+    },
+    "toy": {
+      "file_count": 10,
+      "files": [
+        "Stage1_Sine_Gaussian_Clean.xlsx",
+        "Stage1_Sine_Gaussian_Outliers.xlsx",
+        "Stage1_Sine_MixedNoise.xlsx",
+        "Stage1_Sine_Truncated.xlsx",
+        "Stage2_GARCH_Gaussian_Clean.xlsx",
+        "Stage2_GARCH_Gaussian_Outliers.xlsx",
+        "Stage2_GARCH_MixedNoise.xlsx",
+        "Stage3_MackeyGlass_Gaussian_Clean.xlsx",
+        "Stage3_MackeyGlass_Gaussian_Outliers.xlsx",
+        "Stage3_MackeyGlass_MixedNoise.xlsx"
+      ]
+    },
+    "uci/boston": {
+      "n_cols": 14,
+      "n_features": 13,
+      "n_rows": 506,
+      "n_splits": 20
+    },
+    "uci/concrete": {
+      "n_cols": 9,
+      "n_features": 8,
+      "n_rows": 1030,
+      "n_splits": 20
+    },
+    "uci/energy": {
+      "n_cols": 9,
+      "n_features": 8,
+      "n_rows": 768,
+      "n_splits": 20
+    },
+    "uci/kin8nm": {
+      "n_cols": 9,
+      "n_features": 8,
+      "n_rows": 8192,
+      "n_splits": 20
+    },
+    "uci/naval": {
+      "n_cols": 18,
+      "n_features": 16,
+      "n_rows": 11934,
+      "n_splits": 20
+    },
+    "uci/power": {
+      "n_cols": 5,
+      "n_features": 4,
+      "n_rows": 9568,
+      "n_splits": 20
+    },
+    "uci/protein": {
+      "n_cols": 10,
+      "n_features": 9,
+      "n_rows": 45730,
+      "n_splits": 5
+    },
+    "uci/wine": {
+      "n_cols": 12,
+      "n_features": 11,
+      "n_rows": 1599,
+      "n_splits": 20
+    },
+    "uci/yacht": {
+      "n_cols": 7,
+      "n_features": 6,
+      "n_rows": 308,
+      "n_splits": 20
+    }
+  },
+  "sources": {
+    "ett": {
+      "commit": "1d16c8f4f943005d613b5bc962e9eeb06058cf07",
+      "repo": "https://github.com/zhouhaoyi/ETDataset"
+    },
+    "toy": {
+      "generator": "BNN_toy_generator.py",
+      "scenarios": [
+        "Gaussian_Clean",
+        "Gaussian_Outliers",
+        "MixedNoise",
+        "Truncated"
+      ],
+      "stages": [
+        1,
+        2,
+        3
+      ]
+    },
+    "uci": {
+      "commit": "6eb4497628d12b0f300f4b4f6bdc386bebad565c",
+      "protocol": "Hernandez-Lobato & Adams (2015), official splits",
+      "repo": "https://github.com/yaringal/DropoutUncertaintyExps"
+    }
+  }
+}
