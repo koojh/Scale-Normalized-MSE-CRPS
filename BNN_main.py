@@ -686,12 +686,25 @@ def run_ett(args, tracker: BNN_results.ResultsTracker, device, loss_list: list):
             print(f"[ERROR] {e}")
             return
 
-        arch_cfg = {
-            "hidden_units": args.hidden_units if getattr(args, "hidden_units", None) is not None else [256, 256],
-            "n_hidden_layers": args.n_hidden_layers if getattr(args, "n_hidden_layers", None) is not None else (len(args.hidden_units) if getattr(args, "hidden_units", None) else 2),
-            "batch_size": config.CONFIG.get("batch_size", 256),
-            "is_bounded": False,
-        }
+        if getattr(args, "arch_type", "mlp") == "dlinear":
+            n_channels = len(data_dict["feature_names"])
+            seq_len = data_dict["input_dim"] // n_channels
+            arch_cfg = {
+                "arch_type": "dlinear",
+                "seq_len": seq_len,
+                "n_channels": n_channels,
+                "target_channel": data_dict["target_col_idx"],
+                "kernel_size": getattr(args, "kernel_size", 25),
+                "batch_size": config.CONFIG.get("batch_size", 256),
+                "is_bounded": False,
+            }
+        else:
+            arch_cfg = {
+                "hidden_units": args.hidden_units if getattr(args, "hidden_units", None) is not None else [256, 256],
+                "n_hidden_layers": args.n_hidden_layers if getattr(args, "n_hidden_layers", None) is not None else (len(args.hidden_units) if getattr(args, "hidden_units", None) else 2),
+                "batch_size": config.CONFIG.get("batch_size", 256),
+                "is_bounded": False,
+            }
 
         for loss_cfg in loss_list:
             for seed in seeds:
@@ -872,9 +885,14 @@ def main():
     parser.add_argument("--hybrid_mean_loss", default="mse", choices=["mse", "mae"], help="Hybrid location loss: mse or mae (Claim C1 ablation)")
     parser.add_argument("--toy_noise_scale", type=float, default=1.0, help="Toy benchmark noise scale factor (e.g. 0.5, 1.0, 1.5, 2.0)")
     parser.add_argument("--ablation", default="none", help="Ablation identifier tag recorded in results CSV (default 'none')")
+    parser.add_argument("--arch_type", default="mlp", choices=["mlp", "dlinear"], help="ETTh1 backbone architecture (mlp or dlinear)")
+    parser.add_argument("--kernel_size", type=int, default=25, help="DLinear moving-average decomposition kernel size")
     parser.add_argument("--save_predictions", action="store_true", help="Save compressed .npz prediction dumps")
 
     args = parser.parse_args()
+
+    if args.benchmark == "ett" and args.arch_type == "dlinear" and args.ablation == "none":
+        args.ablation = "dlinear" if args.backbone == "mcdropout" else "dlinear_ensemble"
 
 
     if args.losses:
@@ -892,9 +910,10 @@ def main():
 
 
     primary_benchmark = "toy" if args.benchmark == "all" else args.benchmark
+    tracker_backbone = "dlinear" if (primary_benchmark == "ett" and args.arch_type == "dlinear") else args.backbone
     tracker = BNN_results.ResultsTracker(
         benchmark=primary_benchmark,
-        backbone=args.backbone,
+        backbone=tracker_backbone,
         smoke=args.smoke,
         overwrite=args.overwrite,
     )

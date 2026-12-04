@@ -9,7 +9,6 @@ This repository provides PyTorch implementations of heteroscedastic BNN training
 
 ## Code Structure
 
-### Core Modules
 | File | Description |
 |---|---|
 | `config.py` | Global paths, benchmark settings, and objective configurations |
@@ -22,17 +21,8 @@ This repository provides PyTorch implementations of heteroscedastic BNN training
 | `BNN_datasets_ett.py` | Chronological ETTh1 24-hour multi-step forecasting loader |
 | `BNN_results.py` | Unified CSV/NPZ benchmark result logger |
 | `BNN_stats.py` | Wilcoxon signed-rank, Holm--Bonferroni, Friedman/Iman--Davenport, and Nemenyi tests |
-| `BNN_main.py` | Unified training and evaluation runner across all suites |
+| `BNN_main.py` | Unified CLI runner for all benchmarks, inference schemes, and backbones (`mlp` / `dlinear`) |
 | `prepare_data.py` | Dataset download, deterministic toy generation, and SHA-256 verification |
-
-### Experiment Runners (`scripts/`)
-| Script | Description |
-|---|---|
-| `scripts/run_e1_parallel.py` | Suite 1: Synthetic E1 12-cell grid (MC Dropout & Deep Ensembles) |
-| `scripts/run_toy_curves_phase2.py` | Suite 1: Diagnostic series (D1--D3) |
-| `scripts/run_uci_parallel.py` | Suite 2: UCI 9 tabular benchmarks (MC Dropout & Deep Ensembles) |
-| `scripts/run_ett_parallel.py` | Suite 3: ETTh1 2-layer MLP forecasting (MC Dropout & Deep Ensembles) |
-| `scripts/run_ett_dlinear.py` | Suite 3: ETTh1 DLinear backbone control (MC Dropout) |
 
 ## Experimental Data
 
@@ -56,8 +46,10 @@ pip install -r requirements.txt
 
 ```bash
 python prepare_data.py --toy
-python scripts/run_e1_parallel.py
-python scripts/run_uci_parallel.py
-python scripts/run_ett_parallel.py
-python scripts/run_ett_dlinear.py
+python BNN_main.py --benchmark e1 --backbone mcdropout
+python BNN_main.py --benchmark uci --all_splits --backbone mcdropout
+python BNN_main.py --benchmark ett --backbone mcdropout
+python BNN_main.py --benchmark ett --arch_type dlinear --backbone mcdropout
 ```
+
+Use `--backbone ensemble` for Deep Ensembles ($K=5$) and `--losses` to select specific objectives (e.g., `--losses nll crps hybrid_norm_ep1:0.5 hybrid_rmse:0.5`).
