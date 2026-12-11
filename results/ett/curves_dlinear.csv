@@ -1,1 +1,0 @@
-run_key,epoch,stage,train_loss,val_loss_own,val_mse,val_crps,val_nll,sigma_mean,sigma_min,grad_norm_mu,grad_norm_logvar,lr

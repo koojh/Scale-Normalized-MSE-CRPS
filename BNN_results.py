@@ -93,7 +93,6 @@ CURVES_COLUMNS = [
     "lr",
 ]
 
-
 def get_code_version() -> str:
 
     try:
@@ -106,7 +105,6 @@ def get_code_version() -> str:
     except Exception:
         return "nogit"
 
-
 def build_run_key(benchmark: str, dataset: str, scenario: str, backbone: str,
                   loss_name: str, loss_param: str, eval_dist: str, es_metric: str,
                   split_idx: str, seed: str, ablation: str = "none") -> str:
@@ -115,7 +113,6 @@ def build_run_key(benchmark: str, dataset: str, scenario: str, backbone: str,
     if ablation and ablation != "none":
         return f"{base}|{ablation}"
     return base
-
 
 def _extract_row_key(row: dict) -> str:
 
@@ -133,7 +130,6 @@ def _extract_row_key(row: dict) -> str:
         ablation=row.get("ablation", "none"),
     )
 
-
 def get_max_output_bytes(max_file_bytes: int = None) -> int:
 
     if max_file_bytes is not None:
@@ -143,14 +139,12 @@ def get_max_output_bytes(max_file_bytes: int = None) -> int:
         return max(1, int(env_val))
     return max(1, int(config.CONFIG.get("max_output_file_bytes", DEFAULT_MAX_OUTPUT_BYTES)))
 
-
 def shard_path(base_path: str, part_idx: int) -> str:
 
     if part_idx <= 0:
         return base_path
     stem, ext = os.path.splitext(base_path)
     return f"{stem}_part{part_idx:03d}{ext}"
-
 
 def parse_shard_index(base_path: str, candidate_path: str):
 
@@ -165,7 +159,6 @@ def parse_shard_index(base_path: str, candidate_path: str):
     stem, ext = os.path.splitext(base_name)
     match = re.match(rf"^{re.escape(stem)}_part(\d+){re.escape(ext)}$", cand_name)
     return int(match.group(1)) if match else None
-
 
 def list_sharded_files(base_path: str) -> list:
 
@@ -184,21 +177,17 @@ def list_sharded_files(base_path: str) -> list:
     shards.sort(key=lambda item: item[0])
     return [p for _, p in shards]
 
-
 def list_csv_shards(base_csv_path: str) -> list:
 
     return list_sharded_files(base_csv_path)
-
 
 def sharded_csv_exists(base_csv_path: str) -> bool:
 
     return len(list_sharded_files(base_csv_path)) > 0
 
-
 def sharded_npz_exists(npz_path: str) -> bool:
 
     return len(list_sharded_files(npz_path)) > 0
-
 
 def remove_sharded_files(base_path: str, keep_part0: bool = False) -> None:
 
@@ -207,7 +196,6 @@ def remove_sharded_files(base_path: str, keep_part0: bool = False) -> None:
             continue
         if os.path.exists(path):
             os.remove(path)
-
 
 @contextmanager
 def _acquire_file_lock(lock_path: str, timeout: float = 60.0):
@@ -248,18 +236,15 @@ def _acquire_file_lock(lock_path: str, timeout: float = 60.0):
         else:
             yield
 
-
 def _serialize_csv_header(columns: list) -> bytes:
     buf = io.StringIO()
     csv.writer(buf).writerow(columns)
     return buf.getvalue().encode("utf-8")
 
-
 def _serialize_csv_row(columns: list, row_dict: dict) -> bytes:
     buf = io.StringIO()
     csv.DictWriter(buf, fieldnames=columns, extrasaction="ignore").writerow(row_dict)
     return buf.getvalue().encode("utf-8")
-
 
 def iter_sharded_csv_chunks(base_csv_path: str, chunksize: int = 50000, **read_csv_kwargs):
 
@@ -268,7 +253,6 @@ def iter_sharded_csv_chunks(base_csv_path: str, chunksize: int = 50000, **read_c
         reader = pd.read_csv(shard, chunksize=chunksize, **read_csv_kwargs)
         for chunk in reader:
             yield chunk
-
 
 def read_sharded_csv(base_csv_path: str, filter_fn=None, chunksize: int = 50000, **read_csv_kwargs) -> pd.DataFrame:
 
@@ -291,7 +275,6 @@ def read_sharded_csv(base_csv_path: str, filter_fn=None, chunksize: int = 50000,
     if non_empty:
         return pd.concat(non_empty, ignore_index=True)
     return frames[0]
-
 
 def save_sharded_dataframe_csv(
     df: pd.DataFrame,
@@ -355,7 +338,6 @@ def save_sharded_dataframe_csv(
 
     return written
 
-
 def save_sharded_excel(
     df: pd.DataFrame,
     base_xlsx_path: str,
@@ -394,7 +376,6 @@ def save_sharded_excel(
         part_idx += 1
     return written
 
-
 def read_sharded_excel(base_xlsx_path: str) -> pd.DataFrame:
 
     shards = list_sharded_files(base_xlsx_path)
@@ -405,7 +386,6 @@ def read_sharded_excel(base_xlsx_path: str) -> pd.DataFrame:
     frames = [pd.read_excel(s) for s in shards]
     non_empty = [f for f in frames if not f.empty]
     return pd.concat(non_empty, ignore_index=True) if non_empty else frames[0]
-
 
 def _save_npz_homogeneous(
     npz_path: str,
@@ -440,7 +420,6 @@ def _save_npz_homogeneous(
         pos = end
         part_idx += 1
     return written
-
 
 def _save_npz_heterogeneous(npz_path: str, arr_dict: dict, limit: int) -> list:
 
@@ -496,7 +475,6 @@ def _save_npz_heterogeneous(npz_path: str, arr_dict: dict, limit: int) -> list:
     _flush_curr()
     return written
 
-
 def save_npz_sharded(npz_path: str, max_file_bytes: int = None, **arrays) -> list:
 
     limit = get_max_output_bytes(max_file_bytes)
@@ -518,7 +496,6 @@ def save_npz_sharded(npz_path: str, max_file_bytes: int = None, **arrays) -> lis
         split_keys = [k for k, arr in arr_dict.items() if arr.ndim >= 1 and arr.shape[0] == common_len]
         return _save_npz_homogeneous(npz_path, arr_dict, split_keys, limit, single_size)
     return _save_npz_heterogeneous(npz_path, arr_dict, limit)
-
 
 def load_npz_sharded(npz_path: str) -> dict:
 
@@ -544,7 +521,6 @@ def load_npz_sharded(npz_path: str) -> dict:
         result[key] = np.concatenate(chunks, axis=0)
     return result
 
-
 class ResultsTracker:
 
     def __init__(
@@ -554,24 +530,40 @@ class ResultsTracker:
         smoke: bool = False,
         overwrite: bool = False,
         max_file_bytes: int = None,
+        read_only: bool = False,
     ):
         self.benchmark = benchmark
         self.backbone = backbone
         self.smoke = smoke
         self.overwrite = overwrite
+        self.read_only = read_only
         self.max_file_bytes = get_max_output_bytes(max_file_bytes)
 
         base_res_dir = os.path.join(config.PATHS["results"], "smoke") if smoke else config.PATHS["results"]
         self.base_dir = base_res_dir
         self.out_dir = os.path.join(base_res_dir, benchmark)
-        os.makedirs(self.out_dir, exist_ok=True)
-
         self.results_path = os.path.join(self.out_dir, f"results_{backbone}.csv")
         self.curves_path = os.path.join(self.out_dir, f"curves_{backbone}.csv")
 
         self.existing_keys = set()
-        self._init_results_file()
-        self._init_curves_file()
+        if self.read_only:
+            self._load_existing_keys_readonly()
+        else:
+            os.makedirs(self.out_dir, exist_ok=True)
+            self._init_results_file()
+            self._init_curves_file()
+
+    def _load_existing_keys_readonly(self):
+
+        if self.overwrite:
+            return
+        for shard in list_csv_shards(self.results_path):
+            try:
+                with open(shard, "r", encoding="utf-8") as f:
+                    for row in csv.DictReader(f):
+                        self.existing_keys.add(_extract_row_key(row))
+            except Exception as e:
+                print(f"[WARN] Error reading existing results from {shard}: {e}")
 
     def get_results_paths(self) -> list:
 
@@ -662,13 +654,16 @@ class ResultsTracker:
 
     def record_run(self, row_dict: dict):
 
+        if self.read_only:
+            raise RuntimeError("Cannot write to a read-only ResultsTracker.")
         self._append_sharded_csv_row(self.results_path, RESULTS_COLUMNS, row_dict)
         self.existing_keys.add(_extract_row_key(row_dict))
 
     def record_curve_epoch(self, curve_dict: dict):
 
+        if self.read_only:
+            raise RuntimeError("Cannot write to a read-only ResultsTracker.")
         self._append_sharded_csv_row(self.curves_path, CURVES_COLUMNS, curve_dict)
-
 
 def split_oversized_file(path: str, max_file_bytes: int = None) -> list:
 

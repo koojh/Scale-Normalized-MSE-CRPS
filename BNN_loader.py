@@ -3,7 +3,6 @@ import pandas as pd
 from numpy.lib.stride_tricks import sliding_window_view
 from sklearn.preprocessing import StandardScaler
 
-
 def create_sequences_for_original(data, target_col_idx, lookback_b, horizon_h):
 
     num_samples = len(data) - lookback_b - horizon_h + 1
@@ -19,7 +18,6 @@ def create_sequences_for_original(data, target_col_idx, lookback_b, horizon_h):
 
     return np.array(X, dtype=np.float32), np.array(y, dtype=np.float32)
 
-
 def load_static_toy_data(filepath, TARGET_COL="Value", train_ratio=0.7, val_ratio=0.1, horizon_h=1):
 
     df = pd.read_excel(filepath)
@@ -32,8 +30,8 @@ def load_static_toy_data(filepath, TARGET_COL="Value", train_ratio=0.7, val_rati
 
     n_total = len(df)
     indices = np.arange(n_total)
-    np.random.seed(42)
-    np.random.shuffle(indices)
+    rng = np.random.RandomState(42)
+    rng.shuffle(indices)
 
     n_train = int(n_total * train_ratio)
     n_val = int(n_total * val_ratio)
@@ -41,7 +39,6 @@ def load_static_toy_data(filepath, TARGET_COL="Value", train_ratio=0.7, val_rati
     train_idx = indices[:n_train]
     val_idx = indices[n_train : n_train + n_val]
     test_idx = np.sort(indices[n_train + n_val :])
-
 
     scaler_X = StandardScaler()
     scaler_X.fit(X_raw[train_idx])
@@ -63,7 +60,6 @@ def load_static_toy_data(filepath, TARGET_COL="Value", train_ratio=0.7, val_rati
         "target_stats": (scaler_y.mean_[0], scaler_y.scale_[0]),
         "input_dim": 1,
     }
-
 
 def load_toy_data(filepath, TARGET_COL="Value", train_ratio=0.7, val_ratio=0.1, horizon_h=1):
 
@@ -98,7 +94,6 @@ def load_toy_data(filepath, TARGET_COL="Value", train_ratio=0.7, val_ratio=0.1, 
         "num_features": 1,
     }
 
-
 def load_e1_cell_data(mean_complexity="Easy", hetero_ratio="Moderate", outlier_type="Clean", seed=42, n_samples=10000):
 
     from BNN_toy_generator import generate_e1_cell
@@ -117,7 +112,6 @@ def load_e1_cell_data(mean_complexity="Easy", hetero_ratio="Moderate", outlier_t
     scaler_X = StandardScaler()
     scaler_X.fit(x[train_idx])
     X_scaled = scaler_X.transform(x)
-
 
     y_raw = raw["y_clean"].reshape(-1, 1).copy()
     y_raw[train_idx] = raw["y_train"].reshape(-1, 1)

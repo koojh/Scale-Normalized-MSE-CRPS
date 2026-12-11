@@ -4,7 +4,6 @@ import sys
 import time
 import numpy as np
 import torch
-import torch.optim as optim
 
 import config
 import BNN_build
@@ -15,18 +14,26 @@ import BNN_ensemble
 import BNN_datasets_uci
 import BNN_datasets_ett
 
-
-def get_de_loss_subset() -> list:
+def get_default_loss_list() -> list:
 
     return [
         {"name": "nll", "param": "", "raw": "nll"},
+        {"name": "beta_nll", "param": "0.25", "beta": 0.25, "raw": "beta_nll:0.25"},
         {"name": "beta_nll", "param": "0.5", "beta": 0.5, "raw": "beta_nll:0.5"},
         {"name": "crps", "param": "", "raw": "crps"},
-        {"name": "hybrid", "param": "0.5", "lam": 0.5, "raw": "hybrid:0.5"},
         {"name": "two_stage_nll", "param": "", "raw": "two_stage_nll", "is_two_stage": True},
         {"name": "two_stage_crps", "param": "", "raw": "two_stage_crps", "is_two_stage": True},
+        {"name": "faithful", "param": "", "raw": "faithful"},
+        {"name": "mse_nll", "param": "0.5", "lam": 0.5, "raw": "mse_nll:0.5"},
+        {"name": "hybrid", "param": "0.5", "lam": 0.5, "raw": "hybrid:0.5"},
+        {"name": "hybrid_norm_ep1", "param": "0.5", "lam": 0.5, "raw": "hybrid_norm_ep1:0.5"},
+        {"name": "hybrid_rmse", "param": "0.5", "lam": 0.5, "raw": "hybrid_rmse:0.5"},
+        {"name": "mse_only", "param": "", "raw": "mse_only"},
     ]
 
+def get_de_loss_subset() -> list:
+
+    return get_default_loss_list()
 
 def parse_loss_string(loss_str: str) -> dict:
 
@@ -38,41 +45,14 @@ def parse_loss_string(loss_str: str) -> dict:
     if name.startswith("two_stage"):
         cfg["is_two_stage"] = True
     if name in ("hybrid", "hybrid_mse", "hybrid_mae", "hybrid_tcrps", "hybrid_tcrps_tmean", "mse_nll", "hybrid_norm", "hybrid_norm_ep1", "hybrid_rmse"):
-        cfg["lam"] = float(param) if param else 0.5
+        lam_val = float(param) if param else 0.5
+        cfg["lam"] = lam_val
+        cfg["param"] = param if param else f"{lam_val:g}"
     elif name == "beta_nll":
-        cfg["beta"] = float(param) if param else 0.5
+        beta_val = float(param) if param else 0.5
+        cfg["beta"] = beta_val
+        cfg["param"] = param if param else f"{beta_val:g}"
     return cfg
-
-
-def get_default_loss_list() -> list:
-
-    losses = [
-        {"name": "nll", "param": "", "raw": "nll"},
-        {"name": "two_stage_nll", "param": "", "raw": "two_stage_nll", "is_two_stage": True},
-        {"name": "two_stage_crps", "param": "", "raw": "two_stage_crps", "is_two_stage": True},
-        {"name": "crps", "param": "", "raw": "crps"},
-    ]
-    for lam in config.CONFIG["lam_grid"]:
-        losses.append({"name": "hybrid", "param": str(lam), "lam": lam, "raw": f"hybrid:{lam}"})
-    for beta in config.CONFIG["beta_grid"]:
-        losses.append({"name": "beta_nll", "param": str(beta), "beta": beta, "raw": f"beta_nll:{beta}"})
-    return losses
-
-
-def compute_calibration_error(y_true, samples):
-
-    levels = [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9]
-    y_flat = y_true.flatten()
-    s_flat = samples.squeeze(-1) if samples.ndim == 3 else samples
-
-    diffs = []
-    for alpha in levels:
-        lower = np.percentile(s_flat, (1.0 - alpha) / 2.0 * 100.0, axis=0)
-        upper = np.percentile(s_flat, (1.0 + alpha) / 2.0 * 100.0, axis=0)
-        empirical_cov = np.mean((y_flat >= lower) & (y_flat <= upper))
-        diffs.append(abs(empirical_cov - alpha))
-    return float(np.mean(diffs))
-
 
 def get_stage_filepath(stage: int, scenario: str) -> str:
 
@@ -84,7 +64,6 @@ def get_stage_filepath(stage: int, scenario: str) -> str:
     fname = filenames.get(stage, f"Stage{stage}_{scenario}.xlsx")
     return os.path.join(config.PATHS["toy"], fname)
 
-
 def execute_job(benchmark: str, dataset: str, scenario: str, split_idx: int, seed: int,
                 data_dict: dict, arch_cfg: dict, loss_cfg: dict,
                 args, tracker: BNN_results.ResultsTracker, device):
@@ -94,7 +73,6 @@ def execute_job(benchmark: str, dataset: str, scenario: str, split_idx: int, see
     loss_param = loss_cfg["param"]
     es_metric = args.es_metric
     is_bounded = arch_cfg.get("is_bounded", False)
-
 
     if loss_name in ("tcrps", "hybrid_tcrps", "hybrid_tcrps_tmean") and not is_bounded:
         print(f"[SKIP] TCRPS loss '{loss_name}' is restricted to {config.CONFIG.get('tcrps_datasets', [])} (current: '{dataset}' / '{scenario}').")
@@ -141,7 +119,6 @@ def execute_job(benchmark: str, dataset: str, scenario: str, split_idx: int, see
     t_start = time.time()
     config.set_seed(seed)
 
-
     X_train, y_train = data_dict["X_train"], data_dict["y_train"]
     X_val, y_val = data_dict["X_val"], data_dict["y_val"]
     X_test, y_test = data_dict["X_test"], data_dict["y_test"]
@@ -150,7 +127,6 @@ def execute_job(benchmark: str, dataset: str, scenario: str, split_idx: int, see
     input_dim = data_dict["input_dim"]
     horizon = data_dict["horizon"]
     true_std_aligned = data_dict.get("true_std")
-
 
     loss_cfg = dict(loss_cfg)
     loss_cfg["two_stage_variant"] = getattr(args, "two_stage_variant", "plateau")
@@ -164,7 +140,6 @@ def execute_job(benchmark: str, dataset: str, scenario: str, split_idx: int, see
         loss_cfg["a"] = a_std
     else:
         a_std = None
-
 
     batch_size = arch_cfg.get("batch_size", config.CONFIG["batch_size"])
     lr = config.CONFIG["lr"]
@@ -224,7 +199,6 @@ def execute_job(benchmark: str, dataset: str, scenario: str, split_idx: int, see
         "grad_norm_logvar": d["grad_norm_logvar"],
         "lr": d["lr"],
     })
-
 
     if backbone == "mcdropout":
         dropout_rate = args.dropout_rate if getattr(args, "dropout_rate", None) is not None else config.CONFIG["dropout_rate"]
@@ -315,7 +289,6 @@ def execute_job(benchmark: str, dataset: str, scenario: str, split_idx: int, see
     else:
         raise ValueError(f"Unknown backbone: {backbone}")
 
-
     if diverged:
         row = {
             "benchmark": benchmark,
@@ -362,7 +335,6 @@ def execute_job(benchmark: str, dataset: str, scenario: str, split_idx: int, see
         tracker.record_run(row)
         print(f"[DIVERGED] {run_key} ({train_time_sec:.1f}s)")
         return
-
 
     true_mean_aligned = data_dict.get("true_mean")
     eval_res = BNN_indices.evaluate_predictions(
@@ -429,7 +401,6 @@ def execute_job(benchmark: str, dataset: str, scenario: str, split_idx: int, see
     tracker.record_run(row)
     print(f"[DONE] {run_key} | CRPS: {eval_res['CRPS']:.4f} | RMSE: {eval_res['RMSE']:.4f} ({train_time_sec:.1f}s)")
 
-
     if getattr(args, "save_predictions", False):
         pred_dir = os.path.join(tracker.base_dir, "predictions", benchmark)
         os.makedirs(pred_dir, exist_ok=True)
@@ -445,7 +416,6 @@ def execute_job(benchmark: str, dataset: str, scenario: str, split_idx: int, see
             sigma_true=true_std_aligned if true_std_aligned is not None else np.array([]),
         )
 
-
     if is_bounded and primary_eval_dist == "normal":
         eval_res_posthoc = BNN_indices.evaluate_predictions(
             components_mu=components_mu,
@@ -457,10 +427,16 @@ def execute_job(benchmark: str, dataset: str, scenario: str, split_idx: int, see
             a_std=a_std,
             samples_per_component=config.CONFIG.get("samples_per_component", 20),
             true_std=true_std_aligned,
+            true_mean=true_mean_aligned,
         )
         row_posthoc = dict(row)
         row_posthoc["eval_dist"] = "truncnormal_posthoc"
         row_posthoc["RMSE"] = round(eval_res_posthoc["RMSE"], 6)
+        row_posthoc["RMSE_mu"] = round(eval_res_posthoc["RMSE_mu"], 6) if not np.isnan(eval_res_posthoc.get("RMSE_mu", float("nan"))) else ""
+        row_posthoc["RMSE_mu_hinoise"] = round(eval_res_posthoc["RMSE_mu_hinoise"], 6) if not np.isnan(eval_res_posthoc.get("RMSE_mu_hinoise", float("nan"))) else ""
+        row_posthoc["MAE_sigma"] = round(eval_res_posthoc["MAE_sigma"], 6) if not np.isnan(eval_res_posthoc.get("MAE_sigma", float("nan"))) else ""
+        row_posthoc["W2"] = round(eval_res_posthoc["W2"], 6) if not np.isnan(eval_res_posthoc.get("W2", float("nan"))) else ""
+        row_posthoc["CRPS_cf"] = round(eval_res_posthoc["CRPS_cf"], 6) if not np.isnan(eval_res_posthoc.get("CRPS_cf", float("nan"))) else ""
         row_posthoc["NLL_mix"] = round(eval_res_posthoc["NLL_mix"], 6)
         row_posthoc["NLL_mm"] = round(eval_res_posthoc["NLL_mm"], 6)
         row_posthoc["CRPS"] = round(eval_res_posthoc["CRPS"], 6)
@@ -475,7 +451,6 @@ def execute_job(benchmark: str, dataset: str, scenario: str, split_idx: int, see
         row_posthoc["Aleatoric_Std_MAE_t+1"] = round(eval_res_posthoc["Aleatoric_Std_MAE_t+1"], 6) if not np.isnan(eval_res_posthoc["Aleatoric_Std_MAE_t+1"]) else ""
         tracker.record_run(row_posthoc)
         print(f"[DONE posthoc] {posthoc_key} | CRPS: {eval_res_posthoc['CRPS']:.4f} | RMSE: {eval_res_posthoc['RMSE']:.4f}")
-
 
 def run_e1(args, tracker: BNN_results.ResultsTracker, device, loss_list: list):
 
@@ -523,7 +498,6 @@ def run_e1(args, tracker: BNN_results.ResultsTracker, device, loss_list: list):
                             device=device
                         )
 
-
 def run_experiment_job(stage: int, scenario: str, loss_cfg: dict, seed: int,
                        args, tracker: BNN_results.ResultsTracker, device):
 
@@ -532,7 +506,6 @@ def run_experiment_job(stage: int, scenario: str, loss_cfg: dict, seed: int,
     args_copy.scenarios = [scenario]
     args_copy.seeds = [seed]
     run_toy(args_copy, tracker, device, [loss_cfg])
-
 
 def run_toy(args, tracker: BNN_results.ResultsTracker, device, loss_list: list):
 
@@ -555,6 +528,7 @@ def run_toy(args, tracker: BNN_results.ResultsTracker, device, loss_list: list):
                 X_test, y_test = raw_dict["X_test"], raw_dict["y_test"]
                 input_dim = raw_dict["input_dim"]
                 true_std_aligned = raw_dict["true_std_test"]
+                true_mean_aligned = raw_dict.get("true_mean_test")
             else:
                 raw_dict = BNN_loader.load_toy_data(filepath, horizon_h=1)
                 lookback = 3
@@ -564,6 +538,8 @@ def run_toy(args, tracker: BNN_results.ResultsTracker, device, loss_list: list):
                 X_test, y_test = BNN_loader.create_sequences_for_original(raw_dict["test"], raw_dict["target_idx"], lookback, current_horizon)
                 input_dim = X_train.shape[1]
                 true_std_aligned = raw_dict["true_std_test"][lookback : lookback + len(X_test)]
+                raw_tm = raw_dict.get("true_mean_test")
+                true_mean_aligned = raw_tm[lookback : lookback + len(X_test)] if raw_tm is not None else None
 
             target_mean, target_scale = raw_dict["target_stats"]
             y_test_orig = y_test * target_scale + target_mean
@@ -572,6 +548,8 @@ def run_toy(args, tracker: BNN_results.ResultsTracker, device, loss_list: list):
                 scale = float(args.toy_noise_scale)
                 if true_std_aligned is not None:
                     true_std_aligned = true_std_aligned * scale
+                if true_mean_aligned is not None:
+                    true_mean_aligned = (true_mean_aligned - target_mean) * scale + target_mean
                 y_train = y_train * scale
                 y_val = y_val * scale
                 y_test = y_test * scale
@@ -589,6 +567,7 @@ def run_toy(args, tracker: BNN_results.ResultsTracker, device, loss_list: list):
                 "input_dim": input_dim,
                 "horizon": 1,
                 "true_std": true_std_aligned,
+                "true_mean": true_mean_aligned,
             }
 
             dataset_name = f"Stage{stage}"
@@ -621,7 +600,6 @@ def run_toy(args, tracker: BNN_results.ResultsTracker, device, loss_list: list):
                         tracker=tracker,
                         device=device,
                     )
-
 
 def run_uci(args, tracker: BNN_results.ResultsTracker, device, loss_list: list):
 
@@ -673,7 +651,6 @@ def run_uci(args, tracker: BNN_results.ResultsTracker, device, loss_list: list):
                     device=device,
                 )
 
-
 def run_ett(args, tracker: BNN_results.ResultsTracker, device, loss_list: list):
 
     datasets = args.datasets if args.datasets is not None else ["ETTh1"]
@@ -722,7 +699,6 @@ def run_ett(args, tracker: BNN_results.ResultsTracker, device, loss_list: list):
                     device=device,
                 )
 
-
 def _compute_benchmark_plan(bench: str, args, loss_list: list, tracker: BNN_results.ResultsTracker) -> dict:
 
     backbone = args.backbone
@@ -731,7 +707,26 @@ def _compute_benchmark_plan(bench: str, args, loss_list: list, tracker: BNN_resu
     total_runs = 0
     remaining_runs = 0
 
-    if bench == "toy":
+    if bench == "e1":
+        means = getattr(args, "e1_means", None) or ["Easy", "Hard"]
+        heteros = getattr(args, "e1_heteros", None) or ["Moderate", "Wide"]
+        outliers = getattr(args, "e1_outliers", None) or ["Clean", "Outliers_1pct", "Outliers_5pct"]
+        seeds = args.seeds if args.seeds is not None else ([10] if args.smoke else config.CONFIG["seeds"])
+        for m_comp in means:
+            for h_ratio in heteros:
+                for o_type in outliers:
+                    cell_name = f"{m_comp}_{h_ratio}_{o_type}"
+                    for sd in seeds:
+                        for l_cfg in loss_list:
+                            l_name = l_cfg["name"]
+                            if l_name in ("tcrps", "hybrid_tcrps", "hybrid_tcrps_tmean"):
+                                continue
+                            total_runs += 1
+                            key = BNN_results.build_run_key("e1", cell_name, "", backbone, l_name, l_cfg["param"], "normal", es_metric, "0", str(sd), ablation=ablation_tag)
+                            if not tracker.has_run(key):
+                                remaining_runs += 1
+
+    elif bench == "toy":
         stages = args.stages
         scenarios = args.scenarios
         seeds = args.seeds if args.seeds is not None else config.CONFIG["seeds"]
@@ -788,11 +783,10 @@ def _compute_benchmark_plan(bench: str, args, loss_list: list, tracker: BNN_resu
 
     completed_runs = total_runs - remaining_runs
 
-
     if args.smoke:
         sec_per_run = 0.5
     else:
-        sec_map = {"toy": 5.0, "uci": 3.5, "ett": 12.0}
+        sec_map = {"e1": 4.0, "toy": 5.0, "uci": 3.5, "ett": 12.0}
         sec_per_run = sec_map.get(bench, 5.0)
         if backbone == "ensemble":
             sec_per_run *= 2.5
@@ -807,10 +801,9 @@ def _compute_benchmark_plan(bench: str, args, loss_list: list, tracker: BNN_resu
         "est_min": est_remaining_min,
     }
 
+def print_dry_run(args, loss_list: list, tracker: BNN_results.ResultsTracker = None):
 
-def print_dry_run(args, loss_list: list, tracker: BNN_results.ResultsTracker):
-
-    target_benchmarks = ["toy", "uci", "ett"] if args.benchmark == "all" else [args.benchmark]
+    target_benchmarks = ["e1", "toy", "uci", "ett"] if args.benchmark == "all" else [args.benchmark]
     plans = []
     tot_total = 0
     tot_completed = 0
@@ -818,7 +811,11 @@ def print_dry_run(args, loss_list: list, tracker: BNN_results.ResultsTracker):
     tot_est_min = 0.0
 
     for bench in target_benchmarks:
-        b_tracker = tracker if tracker.benchmark == bench else BNN_results.ResultsTracker(bench, args.backbone, args.smoke, args.overwrite)
+        b_backbone = "dlinear" if (bench == "ett" and getattr(args, "arch_type", "mlp") == "dlinear") else args.backbone
+        if tracker is not None and tracker.benchmark == bench and tracker.backbone == b_backbone:
+            b_tracker = tracker
+        else:
+            b_tracker = BNN_results.ResultsTracker(bench, b_backbone, args.smoke, args.overwrite, read_only=True)
         p = _compute_benchmark_plan(bench, args, loss_list, b_tracker)
         plans.append(p)
         tot_total += p["total"]
@@ -832,6 +829,11 @@ def print_dry_run(args, loss_list: list, tracker: BNN_results.ResultsTracker):
     print(f"Early Stopping : {args.es_metric}")
     print(f"Smoke Mode     : {args.smoke}")
     print(f"Losses ({len(loss_list)})   : {[l['raw'] for l in loss_list]}")
+    if "e1" in target_benchmarks:
+        e1_m = getattr(args, "e1_means", None) or ["Easy", "Hard"]
+        e1_h = getattr(args, "e1_heteros", None) or ["Moderate", "Wide"]
+        e1_o = getattr(args, "e1_outliers", None) or ["Clean", "Outliers_1pct", "Outliers_5pct"]
+        print(f"E1 Grid        : {len(e1_m)}x{len(e1_h)}x{len(e1_o)} cells | Means: {e1_m} | Heteros: {e1_h} | Outliers: {e1_o}")
     if "toy" in target_benchmarks:
         print(f"Toy Stages     : {args.stages} | Scenarios: {args.scenarios}")
     if "uci" in target_benchmarks:
@@ -851,7 +853,6 @@ def print_dry_run(args, loss_list: list, tracker: BNN_results.ResultsTracker):
         print("-------------+-------------+------------+------------+-------------")
         print(f"{'TOTAL':<12} | {tot_total:>11} | {tot_completed:>10} | {tot_remaining:>10} | {tot_est_min:>10.1f} min")
     print("=============================================================================\n")
-
 
 def main():
     parser = argparse.ArgumentParser(description="BNN Hybrid Loss Experiment Driver")
@@ -875,7 +876,6 @@ def main():
     parser.add_argument("--dry_run", action="store_true", help="Print experiment matrix and runtime estimates without running")
     parser.add_argument("--overwrite", action="store_true", help="Overwrite existing runs")
 
-
     parser.add_argument("--dropout_rate", type=float, default=None, help="Dropout rate ablation sweep (e.g. 0.05, 0.1, 0.2, 0.3)")
     parser.add_argument("--mc_samples", type=int, default=None, help="MC Dropout forward passes T sweep (e.g. 20, 50, 100, 200)")
     parser.add_argument("--hidden_units", type=int, nargs="+", default=None, help="Hidden units width ablation (e.g. 50, 100, 200)")
@@ -894,7 +894,6 @@ def main():
     if args.benchmark == "ett" and args.arch_type == "dlinear" and args.ablation == "none":
         args.ablation = "dlinear" if args.backbone == "mcdropout" else "dlinear_ensemble"
 
-
     if args.losses:
         loss_list = [parse_loss_string(l) for l in args.losses]
     elif args.backbone == "ensemble" and not args.de_full_grid:
@@ -908,26 +907,22 @@ def main():
         if args.hybrid_mean_loss == "mae" and l["name"].startswith("hybrid"):
             l["mean_loss"] = "mae"
 
-
-    primary_benchmark = "toy" if args.benchmark == "all" else args.benchmark
-    tracker_backbone = "dlinear" if (primary_benchmark == "ett" and args.arch_type == "dlinear") else args.backbone
-    tracker = BNN_results.ResultsTracker(
-        benchmark=primary_benchmark,
-        backbone=tracker_backbone,
-        smoke=args.smoke,
-        overwrite=args.overwrite,
-    )
-
     if args.dry_run:
-        print_dry_run(args=args, loss_list=loss_list, tracker=tracker)
+        print_dry_run(args=args, loss_list=loss_list)
         return
 
     device = BNN_build.get_device(args.device)
     print(f"Executing on device: {device} | Smoke mode: {args.smoke} | Backbone: {args.backbone}")
 
-    benchmarks_to_run = ["toy", "uci", "ett"] if args.benchmark == "all" else [args.benchmark]
+    benchmarks_to_run = ["e1", "toy", "uci", "ett"] if args.benchmark == "all" else [args.benchmark]
     for bench in benchmarks_to_run:
-        b_tracker = tracker if tracker.benchmark == bench else BNN_results.ResultsTracker(bench, args.backbone, args.smoke, args.overwrite)
+        b_backbone = "dlinear" if (bench == "ett" and args.arch_type == "dlinear") else args.backbone
+        b_tracker = BNN_results.ResultsTracker(
+            benchmark=bench,
+            backbone=b_backbone,
+            smoke=args.smoke,
+            overwrite=args.overwrite,
+        )
         if bench == "toy":
             run_toy(args=args, tracker=b_tracker, device=device, loss_list=loss_list)
         elif bench == "e1":
@@ -936,7 +931,6 @@ def main():
             run_uci(args=args, tracker=b_tracker, device=device, loss_list=loss_list)
         elif bench == "ett":
             run_ett(args=args, tracker=b_tracker, device=device, loss_list=loss_list)
-
 
 if __name__ == "__main__":
     main()

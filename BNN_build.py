@@ -9,14 +9,12 @@ import torch.optim as optim
 from torch.utils.data import TensorDataset, DataLoader
 import config
 
-
 if torch.backends.mps.is_available():
     DEVICE = torch.device("mps")
 elif torch.cuda.is_available():
     DEVICE = torch.device("cuda")
 else:
     DEVICE = torch.device("cpu")
-
 
 def get_device(device_str="auto"):
 
@@ -27,7 +25,6 @@ def get_device(device_str="auto"):
     if device_str == "mps":
         return torch.device("mps" if torch.backends.mps.is_available() else "cpu")
     return torch.device("cpu")
-
 
 class BNN_MultiStep(nn.Module):
 
@@ -50,7 +47,6 @@ class BNN_MultiStep(nn.Module):
         self.features = nn.Sequential(*layers)
         self.horizon = horizon
 
-
         self.mean_head = nn.Linear(in_features, horizon)
         self.logvar_head = nn.Linear(in_features, horizon)
         self.is_faithful = False
@@ -71,7 +67,6 @@ class BNN_MultiStep(nn.Module):
 
         return self._forward_with_features(x, detach_logvar=True)
 
-
 class SeriesDecomposition(nn.Module):
 
     def __init__(self, kernel_size: int = 25):
@@ -87,7 +82,6 @@ class SeriesDecomposition(nn.Module):
         trend = self.avg_pool(x_pad.permute(0, 2, 1)).permute(0, 2, 1)
         seasonal = x - trend
         return seasonal, trend
-
 
 class DLinear_MultiStep(nn.Module):
 
@@ -141,7 +135,6 @@ class DLinear_MultiStep(nn.Module):
 
         return self._forward_with_features(x, detach_logvar=True)
 
-
 def heteroscedastic_loss(true, mean, log_var):
 
     log_var_clamped = torch.clamp(log_var, min=-15.0, max=15.0)
@@ -149,13 +142,11 @@ def heteroscedastic_loss(true, mean, log_var):
     loss = 0.5 * precision * (true - mean)**2 + 0.5 * log_var_clamped + 0.5 * math.log(2 * math.pi)
     return torch.mean(loss)
 
-
 def gaussian_crps_loss(true, mean, log_var):
 
     log_var_clamped = torch.clamp(log_var, min=-15.0, max=15.0)
     std = torch.exp(0.5 * log_var_clamped)
     z = (true - mean) / std
-
 
     pdf = (1.0 / math.sqrt(2.0 * math.pi)) * torch.exp(-0.5 * z**2)
     cdf = 0.5 * (1.0 + torch.erf(z / math.sqrt(2.0)))
@@ -163,13 +154,11 @@ def gaussian_crps_loss(true, mean, log_var):
     crps = std * (z * (2.0 * cdf - 1.0) + 2.0 * pdf - (1.0 / math.sqrt(math.pi)))
     return torch.mean(crps)
 
-
 def hybrid_mse_crps_loss(true, mean, log_var, lambda_param=0.5):
 
     mse = torch.mean((true - mean)**2)
     crps = gaussian_crps_loss(true, mean, log_var)
     return (1.0 - lambda_param) * mse + lambda_param * crps
-
 
 def hybrid_mae_crps_loss(true, mean, log_var, lambda_param=0.5):
 
@@ -177,13 +166,11 @@ def hybrid_mae_crps_loss(true, mean, log_var, lambda_param=0.5):
     crps = gaussian_crps_loss(true, mean, log_var)
     return (1.0 - lambda_param) * mae + lambda_param * crps
 
-
 def hybrid_rmse_loss(true, mean, log_var, lambda_param=0.5, eps=1e-8):
 
     rmse = torch.sqrt(torch.mean((true - mean) ** 2) + eps)
     crps = gaussian_crps_loss(true, mean, log_var)
     return (1.0 - lambda_param) * rmse + lambda_param * crps
-
 
 def beta_nll_loss(true, mean, log_var, beta=0.5):
 
@@ -193,13 +180,11 @@ def beta_nll_loss(true, mean, log_var, beta=0.5):
     weight = variance.detach() ** beta
     return torch.mean(nll * weight)
 
-
 def mse_only_loss(true, mean, log_var):
 
     mse = torch.mean((true - mean)**2)
     var_penalty = 0.1 * torch.mean(log_var**2)
     return mse + var_penalty
-
 
 def faithful_loss(true, mean, log_var):
 
@@ -210,18 +195,15 @@ def faithful_loss(true, mean, log_var):
     nll_var = 0.5 * precision * res_sq + 0.5 * log_var_clamped + 0.5 * math.log(2 * math.pi)
     return mse + torch.mean(nll_var)
 
-
 def mse_nll_loss(true, mean, log_var, lambda_param=0.5):
 
     mse = torch.mean((true - mean)**2)
     nll = heteroscedastic_loss(true, mean, log_var)
     return (1.0 - lambda_param) * mse + lambda_param * nll
 
-
 def standardize_bound(a: float, y_mean: float, y_std: float) -> float:
 
     return float((a - y_mean) / y_std)
-
 
 def truncated_crps_loss(true, mean, log_var, a=0.0, b_min=-5.0):
 
@@ -251,13 +233,11 @@ def truncated_crps_loss(true, mean, log_var, a=0.0, b_min=-5.0):
     Phi_sqrt2_b = 0.5 * (1.0 + torch.erf(b))
     inv_sqrt_pi = 1.0 / math.sqrt(math.pi)
 
-
     crps_ge = (sigma / (p**2)) * (
         z * p * (2.0 * Phi_z + p - 2.0)
         + 2.0 * phi_z * p
         - inv_sqrt_pi * Phi_sqrt2_b
     )
-
 
     phi_b = (1.0 / math.sqrt(2.0 * math.pi)) * torch.exp(-0.5 * b**2)
     crps_a = (sigma / (p**2)) * (
@@ -270,14 +250,12 @@ def truncated_crps_loss(true, mean, log_var, a=0.0, b_min=-5.0):
     crps = torch.where(y >= a_t, crps_ge, crps_lt)
     return torch.mean(crps).to(input_dtype)
 
-
 def hybrid_truncated_crps_loss(true, mean, log_var, lambda_param=0.5, a=0.0, b_min=-5.0):
 
     input_dtype = true.dtype
     mse = torch.mean((true - mean)**2)
     tcrps = truncated_crps_loss(true, mean, log_var, a=a, b_min=b_min)
     return ((1.0 - lambda_param) * mse + lambda_param * tcrps).to(input_dtype)
-
 
 def hybrid_truncated_crps_tmean_loss(true, mean, log_var, lambda_param=0.5, a=0.0, b_min=-5.0):
 
@@ -301,7 +279,6 @@ def hybrid_truncated_crps_tmean_loss(true, mean, log_var, lambda_param=0.5, a=0.
     mse_tmean = torch.mean((y - mu_trunc)**2)
     tcrps = truncated_crps_loss(true, mean, log_var, a=a, b_min=b_min)
     return ((1.0 - lambda_param) * mse_tmean + lambda_param * tcrps).to(input_dtype)
-
 
 def get_loss_function(loss_name, lambda_param=0.5, beta_nll_param=0.5, **kwargs):
 
@@ -388,7 +365,6 @@ def get_loss_function(loss_name, lambda_param=0.5, beta_nll_param=0.5, **kwargs)
     else:
         raise ValueError(f"Unknown loss name: {loss_name}")
 
-
 def get_activation(name):
 
     activations = {
@@ -400,7 +376,6 @@ def get_activation(name):
         raise ValueError(f"Unknown activation: {name}")
     return activations[name]
 
-
 def create_loader(X, y, batch_size, device=DEVICE, shuffle=True):
 
     if len(X) == 0:
@@ -410,13 +385,11 @@ def create_loader(X, y, batch_size, device=DEVICE, shuffle=True):
     dataset = TensorDataset(X_tensor, y_tensor)
     return DataLoader(dataset, batch_size=batch_size, shuffle=shuffle)
 
-
 EARLY_STOP_PATIENCE = config.CONFIG.get("early_stop_patience", 30)
 SWITCH_PATIENCE = config.CONFIG.get("switch_patience", 15)
 SWITCH_MIN_EPOCHS = config.CONFIG.get("switch_min_epochs", 20)
 SWITCH_MAX_EPOCHS = config.CONFIG.get("switch_max_epochs", 100)
 SWITCH_REL_DELTA = config.CONFIG.get("switch_rel_delta", 0.001)
-
 
 class PlateauSwitch:
 
@@ -436,7 +409,6 @@ class PlateauSwitch:
 
     def __call__(self, val_loss, model):
         self.epoch += 1
-
 
         if val_loss < self.best_loss - abs(self.best_loss) * self.rel_delta:
             self.best_loss = val_loss
@@ -464,7 +436,6 @@ class PlateauSwitch:
         if self.best_state_dict is not None:
             model.load_state_dict(self.best_state_dict)
 
-
 class EarlyStopping:
 
     def __init__(self, patience=EARLY_STOP_PATIENCE, min_delta=0.001, warmup=30):
@@ -491,7 +462,6 @@ class EarlyStopping:
             self.best_state_dict = copy.deepcopy(model.state_dict())
             return
 
-
         delta = max(1e-5, abs(self.best_loss) * self.min_delta)
         if val_loss < self.best_loss - delta:
             self.best_loss = val_loss
@@ -507,7 +477,6 @@ class EarlyStopping:
 
         if self.best_state_dict is not None:
             model.load_state_dict(self.best_state_dict)
-
 
 def train_one_epoch(model, loader, optimizer, loss_fn, track_diagnostics=True):
 
@@ -528,7 +497,6 @@ def train_one_epoch(model, loader, optimizer, loss_fn, track_diagnostics=True):
             log_var.retain_grad()
 
         loss = loss_fn(y_b, mean, log_var)
-
 
         if torch.isnan(loss) or torch.isinf(loss):
             return {
@@ -566,7 +534,6 @@ def train_one_epoch(model, loader, optimizer, loss_fn, track_diagnostics=True):
         "sigma_min": np.min(sigma_min_list) if sigma_min_list else 0.0,
         "diverged": False,
     }
-
 
 def validate(model, loader, loss_fn, track_components=True):
 
@@ -611,7 +578,6 @@ def validate(model, loader, loss_fn, track_components=True):
         "val_nll": total_nll / denom if track_components else 0.0,
         "diverged": False,
     }
-
 
 def train_model(
     model,
@@ -665,6 +631,8 @@ def train_model(
                     return (1.0 - a_val) * stage1_loss_fn(t, m, l) + a_val * stage2_loss_fn(t, m, l)
 
                 diag = train_one_epoch(model, train_loader, optimizer, blended_loss_fn)
+                if ep == 1 and hasattr(stage2_loss_fn, "finalize_epoch1"):
+                    stage2_loss_fn.finalize_epoch1()
                 val_diag = validate(model, val_loader, blended_loss_fn)
 
                 if diag["diverged"] or val_diag["diverged"]:
@@ -710,7 +678,6 @@ def train_model(
             )
             max_s1_epochs = min(max_epochs, fixed_switch if fixed_switch is not None else plateau_switch.max_epochs)
             fixed_s1_target = max(1, int(max_s1_epochs * two_stage_ratio)) if two_stage_variant == "fixed_ratio" else None
-
 
             for ep in range(1, max_s1_epochs + 1):
                 total_epochs += 1
@@ -866,7 +833,6 @@ def train_model(
         "train_time_sec": train_time_sec,
     }
 
-
 class MCDropoutPredictor:
 
     def __init__(self, model, mc_samples=config.CONFIG.get("mc_samples", 100), chunk_size=100,
@@ -874,7 +840,6 @@ class MCDropoutPredictor:
         self.model = model
         self.mc_samples = mc_samples
         self.chunk_size = chunk_size
-
 
         self.max_rows_per_pass = max_rows_per_pass
         self.device = device or (next(model.parameters()).device if list(model.parameters()) else DEVICE)

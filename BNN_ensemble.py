@@ -1,12 +1,9 @@
-import copy
 import time
 import numpy as np
 import torch
 import torch.nn as nn
-from torch.utils.data import DataLoader, TensorDataset
 import config
 import BNN_build
-
 
 class DeepEnsemble(nn.Module):
 
@@ -63,7 +60,6 @@ class DeepEnsemble(nn.Module):
         aleatoric_var = np.mean(var_k, axis=0)
         return pred_mean, epistemic_var, aleatoric_var
 
-
 def train_deep_ensemble(
     ensemble,
     X_train,
@@ -97,10 +93,8 @@ def train_deep_ensemble(
         member_seed = base_seed * 1000 + m
         config.set_seed(member_seed)
 
-
         train_loader = BNN_build.create_loader(X_train, y_train, batch_size=batch_size, device=dev, shuffle=True)
         val_loader = BNN_build.create_loader(X_val, y_val, batch_size=batch_size, device=dev, shuffle=False)
-
 
         m_curve_cb = curve_callback if m == 0 else None
 

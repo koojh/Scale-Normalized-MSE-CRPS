@@ -46,10 +46,11 @@ pip install -r requirements.txt
 
 ```bash
 python prepare_data.py --toy
+python prepare_data.py --verify
 python BNN_main.py --benchmark e1 --backbone mcdropout
 python BNN_main.py --benchmark uci --all_splits --backbone mcdropout
 python BNN_main.py --benchmark ett --backbone mcdropout
 python BNN_main.py --benchmark ett --arch_type dlinear --backbone mcdropout
 ```
 
-Use `--backbone ensemble` for Deep Ensembles ($K=5$) and `--losses` to select specific objectives (e.g., `--losses nll crps hybrid_norm_ep1:0.5 hybrid_rmse:0.5`).
+By default, `BNN_main.py` runs the 12-objective comparison suite (`nll`, `beta_nll:0.25`, `beta_nll:0.5`, `crps`, `two_stage_nll`, `two_stage_crps`, `faithful`, `mse_nll:0.5`, `hybrid:0.5`, `hybrid_norm_ep1`, `hybrid_rmse`, `mse_only`; `two_stage_nll` is omitted in the logged E1 benchmark results) and automatically skips runs already present in `results/`. Set `BNN_RESULTS_DIR=/path/to/output` (or pass `--overwrite`) to run into a clean directory, use `--backbone ensemble` for Deep Ensembles ($K=5$), `--dry_run` to inspect the run matrix without modifying files, and `--losses` to select specific objectives (e.g., `--losses nll crps hybrid_norm_ep1 hybrid_rmse`).

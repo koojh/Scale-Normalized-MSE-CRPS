@@ -4,8 +4,28 @@ import pandas as pd
 import scipy.stats as stats
 import matplotlib.pyplot as plt
 
-import config
+def _filter_primary_rows(df: pd.DataFrame, ablation: str = None, exclude_diverged: bool = False) -> pd.DataFrame:
 
+    df_work = df.copy()
+    if "eval_dist" in df_work.columns:
+        df_work = df_work[df_work["eval_dist"].fillna("normal").astype(str) == "normal"]
+    if "ablation" in df_work.columns:
+        abl_norm = df_work["ablation"].fillna("none").astype(str).str.strip().replace("", "none")
+        if ablation is not None:
+            target = str(ablation).strip() or "none"
+            df_work = df_work[abl_norm == target]
+        else:
+            uniq = set(abl_norm.unique())
+            if "none" in uniq and len(uniq) > 1:
+                df_work = df_work[abl_norm == "none"]
+    if exclude_diverged:
+        if "diverged" in df_work.columns:
+            div_mask = df_work["diverged"].astype(str).str.lower().isin(["true", "1"])
+            if "n_members_diverged" in df_work.columns:
+                mem_div = pd.to_numeric(df_work["n_members_diverged"], errors="coerce").fillna(0) > 0
+                div_mask = div_mask | mem_div
+            df_work = df_work[~div_mask]
+    return df_work
 
 def holm_bonferroni_correction(p_values: list) -> list:
 
@@ -25,12 +45,20 @@ def holm_bonferroni_correction(p_values: list) -> list:
 
     return adj_p
 
-
 def get_method_identifier(row: pd.Series) -> str:
 
     loss_name = str(row.get("loss_name", "")).strip()
     loss_param = row.get("loss_param", "")
-    if loss_name in ("hybrid", "beta_nll", "hybrid_tcrps", "hybrid_tcrps_tmean"):
+    if loss_name in (
+        "hybrid",
+        "beta_nll",
+        "hybrid_tcrps",
+        "hybrid_tcrps_tmean",
+        "hybrid_norm",
+        "hybrid_norm_ep1",
+        "hybrid_rmse",
+        "mse_nll",
+    ):
         try:
             lp_f = float(loss_param)
             if not np.isnan(lp_f):
@@ -38,20 +66,18 @@ def get_method_identifier(row: pd.Series) -> str:
         except (ValueError, TypeError):
             pass
     lp_str = str(loss_param).strip()
-    if lp_str and lp_str.lower() != "nan" and loss_name not in ("nll", "crps", "tcrps", "two_stage_nll", "two_stage_crps"):
+    if lp_str and lp_str.lower() != "nan" and loss_name not in ("nll", "crps", "tcrps", "two_stage_nll", "two_stage_crps", "faithful", "mse_only"):
         return f"{loss_name}:{lp_str}"
     return loss_name
 
-
 def paired_wilcoxon(df: pd.DataFrame, metric: str, method_a: str, method_b: str,
-                    group_cols: list = None, alternative: str = "two-sided") -> pd.DataFrame:
+                    group_cols: list = None, alternative: str = "two-sided",
+                    ablation: str = None) -> pd.DataFrame:
 
     if df.empty:
         return pd.DataFrame()
 
-    df_work = df.copy()
-    if "eval_dist" in df_work.columns:
-        df_work = df_work[df_work["eval_dist"] == "normal"]
+    df_work = _filter_primary_rows(df, ablation=ablation, exclude_diverged=False)
     if "scenario" in df_work.columns:
         df_work["scenario"] = df_work["scenario"].fillna("")
     if "method" not in df_work.columns:
@@ -133,7 +159,6 @@ def paired_wilcoxon(df: pd.DataFrame, metric: str, method_a: str, method_b: str,
         loss_a = int(np.sum(arr_a > arr_b))
         median_diff = float(np.median(diffs))
 
-
         if np.all(diffs == 0.0) or n_valid < 2:
             stat_val = 0.0
             p_val = 1.0
@@ -169,12 +194,10 @@ def paired_wilcoxon(df: pd.DataFrame, metric: str, method_a: str, method_b: str,
     res_df["sig_0.05"] = res_df["p_holm"] < 0.05
     return res_df
 
+def friedman_nemenyi(df: pd.DataFrame, metric: str, methods: list, block_cols: list = None,
+                     ablation: str = None) -> dict:
 
-def friedman_nemenyi(df: pd.DataFrame, metric: str, methods: list, block_cols: list = None) -> dict:
-
-    df_work = df.copy()
-    if "eval_dist" in df_work.columns:
-        df_work = df_work[df_work["eval_dist"] == "normal"]
+    df_work = _filter_primary_rows(df, ablation=ablation, exclude_diverged=True)
     if "method" not in df_work.columns:
         df_work["method"] = df_work.apply(get_method_identifier, axis=1)
 
@@ -182,11 +205,10 @@ def friedman_nemenyi(df: pd.DataFrame, metric: str, methods: list, block_cols: l
     if block_cols is None:
         block_cols = ["dataset"]
 
-
     pivot = df_work.pivot_table(index=block_cols, columns="method", values=metric, aggfunc="mean")
-    pivot = pivot.dropna(how="all")
-
     available_methods = [m for m in methods if m in pivot.columns]
+    pivot = pivot[available_methods].dropna(how="any") if available_methods else pd.DataFrame()
+
     N = len(pivot)
     k = len(available_methods)
 
@@ -194,14 +216,15 @@ def friedman_nemenyi(df: pd.DataFrame, metric: str, methods: list, block_cols: l
         return {
             "ranks": {m: float(i + 1) for i, m in enumerate(methods)},
             "friedman_stat": 0.0,
+            "friedman_p_value": 1.0,
             "iman_davenport_stat": 0.0,
+            "iman_davenport_p_value": 1.0,
             "p_value": 1.0,
             "cd": 0.5,
             "N": N,
             "k": len(methods),
             "methods": methods,
         }
-
 
     ranks_mat = stats.rankdata(pivot[available_methods].values, axis=1)
     mean_ranks = np.mean(ranks_mat, axis=0)
@@ -210,14 +233,15 @@ def friedman_nemenyi(df: pd.DataFrame, metric: str, methods: list, block_cols: l
         if m not in ranks_dict:
             ranks_dict[m] = float(k + 1)
 
-
     sum_r2 = np.sum(mean_ranks ** 2)
     chi2_F = (12.0 * N / (k * (k + 1.0))) * (sum_r2 - (k * ((k + 1.0) ** 2) / 4.0))
-    friedman_p_val = float(stats.chi2.sf(chi2_F, k - 1))
-
+    friedman_p_val = float(stats.chi2.sf(chi2_F, k - 1)) if np.isfinite(chi2_F) else 1.0
 
     denom = (N * (k - 1.0)) - chi2_F
-    if denom > 1e-12:
+    if not np.isfinite(chi2_F) or not np.isfinite(denom):
+        F_F = float("nan")
+        p_val = 1.0
+    elif denom > 1e-12:
         F_F = ((N - 1.0) * chi2_F) / denom
         df1 = k - 1
         df2 = (k - 1) * (N - 1)
@@ -225,7 +249,6 @@ def friedman_nemenyi(df: pd.DataFrame, metric: str, methods: list, block_cols: l
     else:
         F_F = float("inf")
         p_val = 0.0
-
 
     try:
         q_alpha = stats.studentized_range.ppf(0.95, k, np.inf) / np.sqrt(2.0)
@@ -252,7 +275,6 @@ def friedman_nemenyi(df: pd.DataFrame, metric: str, methods: list, block_cols: l
         "methods": methods,
     }
 
-
 def critical_difference_diagram(ranks: dict, cd: float, method_names: list = None, save_path: str = None, title: str = None):
 
     if not ranks:
@@ -267,12 +289,10 @@ def critical_difference_diagram(ranks: dict, cd: float, method_names: list = Non
     ax.set_xlim(0.4, k + 2.6)
     ax.set_ylim(-0.25, 1.38)
 
-
     ax.plot([1, k], [1.0, 1.0], color="black", lw=2)
     for r in range(1, k + 1):
         ax.plot([r, r], [0.97, 1.03], color="black", lw=1.5)
         ax.text(r, 1.06, str(r), ha="center", va="bottom", fontsize=11, fontweight="bold")
-
 
     cd_start = 1.0
     cd_end = min(k, cd_start + cd)
@@ -285,7 +305,6 @@ def critical_difference_diagram(ranks: dict, cd: float, method_names: list = Non
     if title:
         ax.text((1 + k) / 2.0, 1.35, title, ha="center", va="bottom", fontsize=12, fontweight="bold")
 
-
     y_offsets = np.linspace(0.80, 0.12, k)
     for i, (m, r) in enumerate(zip(methods, r_vals)):
         y_pos = y_offsets[i]
@@ -295,7 +314,6 @@ def critical_difference_diagram(ranks: dict, cd: float, method_names: list = Non
         ax.plot(r, 1.0, marker="o", color=pt_color, markersize=8 if is_ours else 6.5)
         ax.plot([r, r], [1.0, y_pos], color=pt_color if is_ours else "#7f8c8d", lw=1.5 if is_ours else 1.0, linestyle=":")
         ax.text(r + 0.08, y_pos, f"{m} ({r:.2f})", ha="left", va="center", fontsize=10.5, fontweight=fw, color=pt_color if is_ours else "black")
-
 
     clique_y = 0.02
     max_j_drawn = -1
@@ -323,8 +341,8 @@ def critical_difference_diagram(ranks: dict, cd: float, method_names: list = Non
         print(f"[SAVED] CD diagram -> {p_base}.png & .pdf")
     plt.close()
 
-
-def sensitivity_summary(df: pd.DataFrame, family: str = "hybrid", metrics: list = None) -> pd.DataFrame:
+def sensitivity_summary(df: pd.DataFrame, family: str = "hybrid", metrics: list = None,
+                        ablation: str = None) -> pd.DataFrame:
 
     if df.empty:
         return pd.DataFrame()
@@ -332,9 +350,7 @@ def sensitivity_summary(df: pd.DataFrame, family: str = "hybrid", metrics: list 
     if metrics is None:
         metrics = ["CRPS", "RMSE"]
 
-    df_fam = df[df["loss_name"] == family].copy()
-    if "eval_dist" in df_fam.columns:
-        df_fam = df_fam[df_fam["eval_dist"] == "normal"]
+    df_fam = _filter_primary_rows(df[df["loss_name"] == family], ablation=ablation, exclude_diverged=True)
     if df_fam.empty:
         return pd.DataFrame()
 
@@ -361,19 +377,16 @@ def sensitivity_summary(df: pd.DataFrame, family: str = "hybrid", metrics: list 
                 if m not in sub.columns:
                     continue
 
-
                 pair_col = "split_idx" if ("split_idx" in sub.columns and sub["split_idx"].nunique() > 1) else "seed"
                 piv = sub.pivot_table(index=pair_col, columns="param_float", values=m, aggfunc="mean")
                 if piv.empty or piv.shape[1] < 2:
                     continue
-
 
                 seed_means = piv.mean(axis=0).values
                 val_std = float(np.std(seed_means, ddof=1)) if len(seed_means) > 1 else 0.0
                 val_range = float(np.max(seed_means) - np.min(seed_means))
                 mean_of_means = float(np.mean(seed_means))
                 val_cv = float(val_std / abs(mean_of_means)) if abs(mean_of_means) > 1e-12 else 0.0
-
 
                 n_seeds = len(piv)
                 boot_stds = []
@@ -415,15 +428,12 @@ def sensitivity_summary(df: pd.DataFrame, family: str = "hybrid", metrics: list 
 
     return pd.DataFrame(results)
 
-
-def select_by_validation(df: pd.DataFrame, family: str) -> pd.DataFrame:
+def select_by_validation(df: pd.DataFrame, family: str, ablation: str = None) -> pd.DataFrame:
 
     if df.empty:
         return pd.DataFrame()
 
-    df_fam = df[df["loss_name"] == family].copy()
-    if "eval_dist" in df_fam.columns:
-        df_fam = df_fam[df_fam["eval_dist"] == "normal"]
+    df_fam = _filter_primary_rows(df[df["loss_name"] == family], ablation=ablation, exclude_diverged=True)
     if df_fam.empty:
         return pd.DataFrame()
 
@@ -461,15 +471,12 @@ def select_by_validation(df: pd.DataFrame, family: str) -> pd.DataFrame:
         return pd.DataFrame()
     return pd.concat(selected_rows, ignore_index=True)
 
-
-def divergence_table(df: pd.DataFrame) -> pd.DataFrame:
+def divergence_table(df: pd.DataFrame, ablation: str = None) -> pd.DataFrame:
 
     if df.empty:
         return pd.DataFrame()
 
-    df_work = df.copy()
-    if "eval_dist" in df_work.columns:
-        df_work = df_work[df_work["eval_dist"] == "normal"]
+    df_work = _filter_primary_rows(df, ablation=ablation, exclude_diverged=False)
     if "method" not in df_work.columns:
         df_work["method"] = df_work.apply(get_method_identifier, axis=1)
 
